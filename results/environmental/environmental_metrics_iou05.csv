@@ -1,0 +1,601 @@
+Condition,Image,Class,TP,FP,FN,Precision,Recall,F1
+original,b63b1c14-f01a2f6b.jpg,car,0,4,3,0.0,0.0,0
+original,b63b1c14-f01a2f6b.jpg,truck,0,0,1,0,0.0,0
+original,b63b1c14-f01a2f6b.jpg,bus,0,0,0,0,0,0
+original,b63b1c14-f01a2f6b.jpg,bicycle,0,0,0,0,0,0
+original,b63b1c14-f01a2f6b.jpg,motorcycle,0,0,0,0,0,0
+original,b63b1c14-f01a2f6b.jpg,traffic light,0,0,0,0,0,0
+original,b2b70230-bad4ff6e.jpg,car,1,5,20,0.16666666666666666,0.047619047619047616,0.07407407407407407
+original,b2b70230-bad4ff6e.jpg,truck,0,1,0,0.0,0,0
+original,b2b70230-bad4ff6e.jpg,bus,0,0,0,0,0,0
+original,b2b70230-bad4ff6e.jpg,bicycle,0,0,0,0,0,0
+original,b2b70230-bad4ff6e.jpg,motorcycle,0,0,0,0,0,0
+original,b2b70230-bad4ff6e.jpg,traffic light,0,0,10,0,0.0,0
+original,bd50478a-4eb79ba3.jpg,car,0,3,6,0.0,0.0,0
+original,bd50478a-4eb79ba3.jpg,truck,0,3,1,0.0,0.0,0
+original,bd50478a-4eb79ba3.jpg,bus,0,0,0,0,0,0
+original,bd50478a-4eb79ba3.jpg,bicycle,0,0,1,0,0.0,0
+original,bd50478a-4eb79ba3.jpg,motorcycle,0,0,0,0,0,0
+original,bd50478a-4eb79ba3.jpg,traffic light,0,4,4,0.0,0.0,0
+original,bc07d865-b2971089.jpg,car,0,1,18,0.0,0.0,0
+original,bc07d865-b2971089.jpg,truck,0,1,2,0.0,0.0,0
+original,bc07d865-b2971089.jpg,bus,0,0,0,0,0,0
+original,bc07d865-b2971089.jpg,bicycle,0,0,0,0,0,0
+original,bc07d865-b2971089.jpg,motorcycle,0,0,0,0,0,0
+original,bc07d865-b2971089.jpg,traffic light,0,0,3,0,0.0,0
+original,bb2f678a-af43ed71.jpg,car,0,6,6,0.0,0.0,0
+original,bb2f678a-af43ed71.jpg,truck,0,0,3,0,0.0,0
+original,bb2f678a-af43ed71.jpg,bus,0,0,0,0,0,0
+original,bb2f678a-af43ed71.jpg,bicycle,0,0,0,0,0,0
+original,bb2f678a-af43ed71.jpg,motorcycle,0,0,0,0,0,0
+original,bb2f678a-af43ed71.jpg,traffic light,0,0,2,0,0.0,0
+original,b764f1b2-7ce1c79f.jpg,car,0,3,7,0.0,0.0,0
+original,b764f1b2-7ce1c79f.jpg,truck,0,0,0,0,0,0
+original,b764f1b2-7ce1c79f.jpg,bus,0,0,0,0,0,0
+original,b764f1b2-7ce1c79f.jpg,bicycle,0,0,0,0,0,0
+original,b764f1b2-7ce1c79f.jpg,motorcycle,0,0,0,0,0,0
+original,b764f1b2-7ce1c79f.jpg,traffic light,0,1,6,0.0,0.0,0
+original,b5dd20c5-ed2da652.jpg,car,0,1,0,0.0,0,0
+original,b5dd20c5-ed2da652.jpg,truck,0,0,0,0,0,0
+original,b5dd20c5-ed2da652.jpg,bus,0,0,0,0,0,0
+original,b5dd20c5-ed2da652.jpg,bicycle,0,0,0,0,0,0
+original,b5dd20c5-ed2da652.jpg,motorcycle,0,0,0,0,0,0
+original,b5dd20c5-ed2da652.jpg,traffic light,0,0,0,0,0,0
+original,c7dab685-05c2f1df.jpg,car,0,3,5,0.0,0.0,0
+original,c7dab685-05c2f1df.jpg,truck,0,0,0,0,0,0
+original,c7dab685-05c2f1df.jpg,bus,0,1,0,0.0,0,0
+original,c7dab685-05c2f1df.jpg,bicycle,0,0,0,0,0,0
+original,c7dab685-05c2f1df.jpg,motorcycle,0,0,0,0,0,0
+original,c7dab685-05c2f1df.jpg,traffic light,0,3,10,0.0,0.0,0
+original,b5479087-2e92b8f5.jpg,car,0,3,12,0.0,0.0,0
+original,b5479087-2e92b8f5.jpg,truck,0,1,0,0.0,0,0
+original,b5479087-2e92b8f5.jpg,bus,0,0,0,0,0,0
+original,b5479087-2e92b8f5.jpg,bicycle,0,0,0,0,0,0
+original,b5479087-2e92b8f5.jpg,motorcycle,0,0,0,0,0,0
+original,b5479087-2e92b8f5.jpg,traffic light,0,0,3,0,0.0,0
+original,c994e726-d8b6115b.jpg,car,0,5,17,0.0,0.0,0
+original,c994e726-d8b6115b.jpg,truck,0,0,0,0,0,0
+original,c994e726-d8b6115b.jpg,bus,0,0,0,0,0,0
+original,c994e726-d8b6115b.jpg,bicycle,0,0,0,0,0,0
+original,c994e726-d8b6115b.jpg,motorcycle,0,0,0,0,0,0
+original,c994e726-d8b6115b.jpg,traffic light,0,0,0,0,0,0
+original,c308561a-7b825f0b.jpg,car,0,3,10,0.0,0.0,0
+original,c308561a-7b825f0b.jpg,truck,0,1,0,0.0,0,0
+original,c308561a-7b825f0b.jpg,bus,0,0,0,0,0,0
+original,c308561a-7b825f0b.jpg,bicycle,0,0,0,0,0,0
+original,c308561a-7b825f0b.jpg,motorcycle,0,0,0,0,0,0
+original,c308561a-7b825f0b.jpg,traffic light,0,2,5,0.0,0.0,0
+original,b3079ec6-df7b2d92.jpg,car,0,3,3,0.0,0.0,0
+original,b3079ec6-df7b2d92.jpg,truck,0,0,0,0,0,0
+original,b3079ec6-df7b2d92.jpg,bus,0,0,0,0,0,0
+original,b3079ec6-df7b2d92.jpg,bicycle,0,0,0,0,0,0
+original,b3079ec6-df7b2d92.jpg,motorcycle,0,0,1,0,0.0,0
+original,b3079ec6-df7b2d92.jpg,traffic light,0,0,0,0,0,0
+original,b2edfbf5-e0fc7810.jpg,car,0,1,5,0.0,0.0,0
+original,b2edfbf5-e0fc7810.jpg,truck,0,1,0,0.0,0,0
+original,b2edfbf5-e0fc7810.jpg,bus,0,0,0,0,0,0
+original,b2edfbf5-e0fc7810.jpg,bicycle,0,0,0,0,0,0
+original,b2edfbf5-e0fc7810.jpg,motorcycle,0,0,0,0,0,0
+original,b2edfbf5-e0fc7810.jpg,traffic light,0,0,0,0,0,0
+original,b585f637-93030b36.jpg,car,0,10,19,0.0,0.0,0
+original,b585f637-93030b36.jpg,truck,0,0,0,0,0,0
+original,b585f637-93030b36.jpg,bus,0,0,0,0,0,0
+original,b585f637-93030b36.jpg,bicycle,0,0,0,0,0,0
+original,b585f637-93030b36.jpg,motorcycle,0,0,0,0,0,0
+original,b585f637-93030b36.jpg,traffic light,0,0,0,0,0,0
+original,bafad57f-2e29ac87.jpg,car,0,6,12,0.0,0.0,0
+original,bafad57f-2e29ac87.jpg,truck,0,1,0,0.0,0,0
+original,bafad57f-2e29ac87.jpg,bus,0,0,0,0,0,0
+original,bafad57f-2e29ac87.jpg,bicycle,0,0,0,0,0,0
+original,bafad57f-2e29ac87.jpg,motorcycle,0,0,0,0,0,0
+original,bafad57f-2e29ac87.jpg,traffic light,0,0,0,0,0,0
+original,bb9712ba-8ec90d89.jpg,car,0,5,9,0.0,0.0,0
+original,bb9712ba-8ec90d89.jpg,truck,0,0,0,0,0,0
+original,bb9712ba-8ec90d89.jpg,bus,0,0,0,0,0,0
+original,bb9712ba-8ec90d89.jpg,bicycle,0,0,0,0,0,0
+original,bb9712ba-8ec90d89.jpg,motorcycle,0,0,0,0,0,0
+original,bb9712ba-8ec90d89.jpg,traffic light,0,0,4,0,0.0,0
+original,c64dd3d9-3981f6e3.jpg,car,0,4,8,0.0,0.0,0
+original,c64dd3d9-3981f6e3.jpg,truck,0,0,0,0,0,0
+original,c64dd3d9-3981f6e3.jpg,bus,0,0,0,0,0,0
+original,c64dd3d9-3981f6e3.jpg,bicycle,0,0,0,0,0,0
+original,c64dd3d9-3981f6e3.jpg,motorcycle,0,0,0,0,0,0
+original,c64dd3d9-3981f6e3.jpg,traffic light,0,0,0,0,0,0
+original,ca17cd93-f9c06b09.jpg,car,0,6,7,0.0,0.0,0
+original,ca17cd93-f9c06b09.jpg,truck,0,0,0,0,0,0
+original,ca17cd93-f9c06b09.jpg,bus,0,0,0,0,0,0
+original,ca17cd93-f9c06b09.jpg,bicycle,0,0,0,0,0,0
+original,ca17cd93-f9c06b09.jpg,motorcycle,0,0,0,0,0,0
+original,ca17cd93-f9c06b09.jpg,traffic light,0,0,5,0,0.0,0
+original,b2c88d3b-1c1ad881.jpg,car,0,1,7,0.0,0.0,0
+original,b2c88d3b-1c1ad881.jpg,truck,0,0,1,0,0.0,0
+original,b2c88d3b-1c1ad881.jpg,bus,0,1,1,0.0,0.0,0
+original,b2c88d3b-1c1ad881.jpg,bicycle,0,0,0,0,0,0
+original,b2c88d3b-1c1ad881.jpg,motorcycle,0,0,0,0,0,0
+original,b2c88d3b-1c1ad881.jpg,traffic light,0,0,3,0,0.0,0
+original,c889c950-53fabe91.jpg,car,0,1,6,0.0,0.0,0
+original,c889c950-53fabe91.jpg,truck,0,0,0,0,0,0
+original,c889c950-53fabe91.jpg,bus,0,0,0,0,0,0
+original,c889c950-53fabe91.jpg,bicycle,0,0,0,0,0,0
+original,c889c950-53fabe91.jpg,motorcycle,0,0,0,0,0,0
+original,c889c950-53fabe91.jpg,traffic light,0,0,0,0,0,0
+dark,b63b1c14-f01a2f6b.jpg,car,0,4,3,0.0,0.0,0
+dark,b63b1c14-f01a2f6b.jpg,truck,0,0,1,0,0.0,0
+dark,b63b1c14-f01a2f6b.jpg,bus,0,0,0,0,0,0
+dark,b63b1c14-f01a2f6b.jpg,bicycle,0,0,0,0,0,0
+dark,b63b1c14-f01a2f6b.jpg,motorcycle,0,0,0,0,0,0
+dark,b63b1c14-f01a2f6b.jpg,traffic light,0,0,0,0,0,0
+dark,b2b70230-bad4ff6e.jpg,car,1,6,20,0.14285714285714285,0.047619047619047616,0.07142857142857142
+dark,b2b70230-bad4ff6e.jpg,truck,0,1,0,0.0,0,0
+dark,b2b70230-bad4ff6e.jpg,bus,0,0,0,0,0,0
+dark,b2b70230-bad4ff6e.jpg,bicycle,0,0,0,0,0,0
+dark,b2b70230-bad4ff6e.jpg,motorcycle,0,0,0,0,0,0
+dark,b2b70230-bad4ff6e.jpg,traffic light,0,0,10,0,0.0,0
+dark,bd50478a-4eb79ba3.jpg,car,0,3,6,0.0,0.0,0
+dark,bd50478a-4eb79ba3.jpg,truck,0,2,1,0.0,0.0,0
+dark,bd50478a-4eb79ba3.jpg,bus,0,0,0,0,0,0
+dark,bd50478a-4eb79ba3.jpg,bicycle,0,0,1,0,0.0,0
+dark,bd50478a-4eb79ba3.jpg,motorcycle,0,0,0,0,0,0
+dark,bd50478a-4eb79ba3.jpg,traffic light,0,2,4,0.0,0.0,0
+dark,bc07d865-b2971089.jpg,car,0,1,18,0.0,0.0,0
+dark,bc07d865-b2971089.jpg,truck,0,1,2,0.0,0.0,0
+dark,bc07d865-b2971089.jpg,bus,0,0,0,0,0,0
+dark,bc07d865-b2971089.jpg,bicycle,0,0,0,0,0,0
+dark,bc07d865-b2971089.jpg,motorcycle,0,0,0,0,0,0
+dark,bc07d865-b2971089.jpg,traffic light,0,0,3,0,0.0,0
+dark,bb2f678a-af43ed71.jpg,car,0,6,6,0.0,0.0,0
+dark,bb2f678a-af43ed71.jpg,truck,0,0,3,0,0.0,0
+dark,bb2f678a-af43ed71.jpg,bus,0,0,0,0,0,0
+dark,bb2f678a-af43ed71.jpg,bicycle,0,0,0,0,0,0
+dark,bb2f678a-af43ed71.jpg,motorcycle,0,0,0,0,0,0
+dark,bb2f678a-af43ed71.jpg,traffic light,0,0,2,0,0.0,0
+dark,b764f1b2-7ce1c79f.jpg,car,0,3,7,0.0,0.0,0
+dark,b764f1b2-7ce1c79f.jpg,truck,0,0,0,0,0,0
+dark,b764f1b2-7ce1c79f.jpg,bus,0,0,0,0,0,0
+dark,b764f1b2-7ce1c79f.jpg,bicycle,0,0,0,0,0,0
+dark,b764f1b2-7ce1c79f.jpg,motorcycle,0,0,0,0,0,0
+dark,b764f1b2-7ce1c79f.jpg,traffic light,0,1,6,0.0,0.0,0
+dark,b5dd20c5-ed2da652.jpg,car,0,0,0,0,0,0
+dark,b5dd20c5-ed2da652.jpg,truck,0,0,0,0,0,0
+dark,b5dd20c5-ed2da652.jpg,bus,0,0,0,0,0,0
+dark,b5dd20c5-ed2da652.jpg,bicycle,0,0,0,0,0,0
+dark,b5dd20c5-ed2da652.jpg,motorcycle,0,0,0,0,0,0
+dark,b5dd20c5-ed2da652.jpg,traffic light,0,0,0,0,0,0
+dark,c7dab685-05c2f1df.jpg,car,0,2,5,0.0,0.0,0
+dark,c7dab685-05c2f1df.jpg,truck,0,1,0,0.0,0,0
+dark,c7dab685-05c2f1df.jpg,bus,0,1,0,0.0,0,0
+dark,c7dab685-05c2f1df.jpg,bicycle,0,0,0,0,0,0
+dark,c7dab685-05c2f1df.jpg,motorcycle,0,0,0,0,0,0
+dark,c7dab685-05c2f1df.jpg,traffic light,0,3,10,0.0,0.0,0
+dark,b5479087-2e92b8f5.jpg,car,0,2,12,0.0,0.0,0
+dark,b5479087-2e92b8f5.jpg,truck,0,1,0,0.0,0,0
+dark,b5479087-2e92b8f5.jpg,bus,0,0,0,0,0,0
+dark,b5479087-2e92b8f5.jpg,bicycle,0,0,0,0,0,0
+dark,b5479087-2e92b8f5.jpg,motorcycle,0,0,0,0,0,0
+dark,b5479087-2e92b8f5.jpg,traffic light,0,0,3,0,0.0,0
+dark,c994e726-d8b6115b.jpg,car,0,2,17,0.0,0.0,0
+dark,c994e726-d8b6115b.jpg,truck,0,0,0,0,0,0
+dark,c994e726-d8b6115b.jpg,bus,0,0,0,0,0,0
+dark,c994e726-d8b6115b.jpg,bicycle,0,0,0,0,0,0
+dark,c994e726-d8b6115b.jpg,motorcycle,0,0,0,0,0,0
+dark,c994e726-d8b6115b.jpg,traffic light,0,0,0,0,0,0
+dark,c308561a-7b825f0b.jpg,car,0,4,10,0.0,0.0,0
+dark,c308561a-7b825f0b.jpg,truck,0,1,0,0.0,0,0
+dark,c308561a-7b825f0b.jpg,bus,0,0,0,0,0,0
+dark,c308561a-7b825f0b.jpg,bicycle,0,0,0,0,0,0
+dark,c308561a-7b825f0b.jpg,motorcycle,0,0,0,0,0,0
+dark,c308561a-7b825f0b.jpg,traffic light,0,2,5,0.0,0.0,0
+dark,b3079ec6-df7b2d92.jpg,car,0,3,3,0.0,0.0,0
+dark,b3079ec6-df7b2d92.jpg,truck,0,0,0,0,0,0
+dark,b3079ec6-df7b2d92.jpg,bus,0,0,0,0,0,0
+dark,b3079ec6-df7b2d92.jpg,bicycle,0,0,0,0,0,0
+dark,b3079ec6-df7b2d92.jpg,motorcycle,0,0,1,0,0.0,0
+dark,b3079ec6-df7b2d92.jpg,traffic light,0,0,0,0,0,0
+dark,b2edfbf5-e0fc7810.jpg,car,0,1,5,0.0,0.0,0
+dark,b2edfbf5-e0fc7810.jpg,truck,0,1,0,0.0,0,0
+dark,b2edfbf5-e0fc7810.jpg,bus,0,0,0,0,0,0
+dark,b2edfbf5-e0fc7810.jpg,bicycle,0,0,0,0,0,0
+dark,b2edfbf5-e0fc7810.jpg,motorcycle,0,0,0,0,0,0
+dark,b2edfbf5-e0fc7810.jpg,traffic light,0,0,0,0,0,0
+dark,b585f637-93030b36.jpg,car,0,10,19,0.0,0.0,0
+dark,b585f637-93030b36.jpg,truck,0,0,0,0,0,0
+dark,b585f637-93030b36.jpg,bus,0,0,0,0,0,0
+dark,b585f637-93030b36.jpg,bicycle,0,0,0,0,0,0
+dark,b585f637-93030b36.jpg,motorcycle,0,0,0,0,0,0
+dark,b585f637-93030b36.jpg,traffic light,0,0,0,0,0,0
+dark,bafad57f-2e29ac87.jpg,car,0,5,12,0.0,0.0,0
+dark,bafad57f-2e29ac87.jpg,truck,0,1,0,0.0,0,0
+dark,bafad57f-2e29ac87.jpg,bus,0,0,0,0,0,0
+dark,bafad57f-2e29ac87.jpg,bicycle,0,0,0,0,0,0
+dark,bafad57f-2e29ac87.jpg,motorcycle,0,0,0,0,0,0
+dark,bafad57f-2e29ac87.jpg,traffic light,0,0,0,0,0,0
+dark,bb9712ba-8ec90d89.jpg,car,0,5,9,0.0,0.0,0
+dark,bb9712ba-8ec90d89.jpg,truck,0,0,0,0,0,0
+dark,bb9712ba-8ec90d89.jpg,bus,0,0,0,0,0,0
+dark,bb9712ba-8ec90d89.jpg,bicycle,0,0,0,0,0,0
+dark,bb9712ba-8ec90d89.jpg,motorcycle,0,0,0,0,0,0
+dark,bb9712ba-8ec90d89.jpg,traffic light,0,0,4,0,0.0,0
+dark,c64dd3d9-3981f6e3.jpg,car,0,5,8,0.0,0.0,0
+dark,c64dd3d9-3981f6e3.jpg,truck,0,0,0,0,0,0
+dark,c64dd3d9-3981f6e3.jpg,bus,0,0,0,0,0,0
+dark,c64dd3d9-3981f6e3.jpg,bicycle,0,0,0,0,0,0
+dark,c64dd3d9-3981f6e3.jpg,motorcycle,0,0,0,0,0,0
+dark,c64dd3d9-3981f6e3.jpg,traffic light,0,0,0,0,0,0
+dark,ca17cd93-f9c06b09.jpg,car,0,6,7,0.0,0.0,0
+dark,ca17cd93-f9c06b09.jpg,truck,0,0,0,0,0,0
+dark,ca17cd93-f9c06b09.jpg,bus,0,0,0,0,0,0
+dark,ca17cd93-f9c06b09.jpg,bicycle,0,0,0,0,0,0
+dark,ca17cd93-f9c06b09.jpg,motorcycle,0,0,0,0,0,0
+dark,ca17cd93-f9c06b09.jpg,traffic light,0,0,5,0,0.0,0
+dark,b2c88d3b-1c1ad881.jpg,car,0,1,7,0.0,0.0,0
+dark,b2c88d3b-1c1ad881.jpg,truck,0,0,1,0,0.0,0
+dark,b2c88d3b-1c1ad881.jpg,bus,0,1,1,0.0,0.0,0
+dark,b2c88d3b-1c1ad881.jpg,bicycle,0,0,0,0,0,0
+dark,b2c88d3b-1c1ad881.jpg,motorcycle,0,0,0,0,0,0
+dark,b2c88d3b-1c1ad881.jpg,traffic light,0,0,3,0,0.0,0
+dark,c889c950-53fabe91.jpg,car,0,1,6,0.0,0.0,0
+dark,c889c950-53fabe91.jpg,truck,0,0,0,0,0,0
+dark,c889c950-53fabe91.jpg,bus,0,0,0,0,0,0
+dark,c889c950-53fabe91.jpg,bicycle,0,0,0,0,0,0
+dark,c889c950-53fabe91.jpg,motorcycle,0,0,0,0,0,0
+dark,c889c950-53fabe91.jpg,traffic light,0,0,0,0,0,0
+low_contrast,b63b1c14-f01a2f6b.jpg,car,0,4,3,0.0,0.0,0
+low_contrast,b63b1c14-f01a2f6b.jpg,truck,0,0,1,0,0.0,0
+low_contrast,b63b1c14-f01a2f6b.jpg,bus,0,0,0,0,0,0
+low_contrast,b63b1c14-f01a2f6b.jpg,bicycle,0,0,0,0,0,0
+low_contrast,b63b1c14-f01a2f6b.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,b63b1c14-f01a2f6b.jpg,traffic light,0,0,0,0,0,0
+low_contrast,b2b70230-bad4ff6e.jpg,car,1,6,20,0.14285714285714285,0.047619047619047616,0.07142857142857142
+low_contrast,b2b70230-bad4ff6e.jpg,truck,0,1,0,0.0,0,0
+low_contrast,b2b70230-bad4ff6e.jpg,bus,0,0,0,0,0,0
+low_contrast,b2b70230-bad4ff6e.jpg,bicycle,0,0,0,0,0,0
+low_contrast,b2b70230-bad4ff6e.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,b2b70230-bad4ff6e.jpg,traffic light,0,0,10,0,0.0,0
+low_contrast,bd50478a-4eb79ba3.jpg,car,0,3,6,0.0,0.0,0
+low_contrast,bd50478a-4eb79ba3.jpg,truck,0,2,1,0.0,0.0,0
+low_contrast,bd50478a-4eb79ba3.jpg,bus,0,0,0,0,0,0
+low_contrast,bd50478a-4eb79ba3.jpg,bicycle,0,0,1,0,0.0,0
+low_contrast,bd50478a-4eb79ba3.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,bd50478a-4eb79ba3.jpg,traffic light,0,2,4,0.0,0.0,0
+low_contrast,bc07d865-b2971089.jpg,car,0,1,18,0.0,0.0,0
+low_contrast,bc07d865-b2971089.jpg,truck,0,1,2,0.0,0.0,0
+low_contrast,bc07d865-b2971089.jpg,bus,0,0,0,0,0,0
+low_contrast,bc07d865-b2971089.jpg,bicycle,0,0,0,0,0,0
+low_contrast,bc07d865-b2971089.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,bc07d865-b2971089.jpg,traffic light,0,0,3,0,0.0,0
+low_contrast,bb2f678a-af43ed71.jpg,car,0,7,6,0.0,0.0,0
+low_contrast,bb2f678a-af43ed71.jpg,truck,0,0,3,0,0.0,0
+low_contrast,bb2f678a-af43ed71.jpg,bus,0,0,0,0,0,0
+low_contrast,bb2f678a-af43ed71.jpg,bicycle,0,0,0,0,0,0
+low_contrast,bb2f678a-af43ed71.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,bb2f678a-af43ed71.jpg,traffic light,0,0,2,0,0.0,0
+low_contrast,b764f1b2-7ce1c79f.jpg,car,0,3,7,0.0,0.0,0
+low_contrast,b764f1b2-7ce1c79f.jpg,truck,0,0,0,0,0,0
+low_contrast,b764f1b2-7ce1c79f.jpg,bus,0,0,0,0,0,0
+low_contrast,b764f1b2-7ce1c79f.jpg,bicycle,0,0,0,0,0,0
+low_contrast,b764f1b2-7ce1c79f.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,b764f1b2-7ce1c79f.jpg,traffic light,0,1,6,0.0,0.0,0
+low_contrast,b5dd20c5-ed2da652.jpg,car,0,0,0,0,0,0
+low_contrast,b5dd20c5-ed2da652.jpg,truck,0,0,0,0,0,0
+low_contrast,b5dd20c5-ed2da652.jpg,bus,0,0,0,0,0,0
+low_contrast,b5dd20c5-ed2da652.jpg,bicycle,0,0,0,0,0,0
+low_contrast,b5dd20c5-ed2da652.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,b5dd20c5-ed2da652.jpg,traffic light,0,0,0,0,0,0
+low_contrast,c7dab685-05c2f1df.jpg,car,0,2,5,0.0,0.0,0
+low_contrast,c7dab685-05c2f1df.jpg,truck,0,1,0,0.0,0,0
+low_contrast,c7dab685-05c2f1df.jpg,bus,0,1,0,0.0,0,0
+low_contrast,c7dab685-05c2f1df.jpg,bicycle,0,0,0,0,0,0
+low_contrast,c7dab685-05c2f1df.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,c7dab685-05c2f1df.jpg,traffic light,0,3,10,0.0,0.0,0
+low_contrast,b5479087-2e92b8f5.jpg,car,0,2,12,0.0,0.0,0
+low_contrast,b5479087-2e92b8f5.jpg,truck,0,1,0,0.0,0,0
+low_contrast,b5479087-2e92b8f5.jpg,bus,0,0,0,0,0,0
+low_contrast,b5479087-2e92b8f5.jpg,bicycle,0,0,0,0,0,0
+low_contrast,b5479087-2e92b8f5.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,b5479087-2e92b8f5.jpg,traffic light,0,0,3,0,0.0,0
+low_contrast,c994e726-d8b6115b.jpg,car,0,2,17,0.0,0.0,0
+low_contrast,c994e726-d8b6115b.jpg,truck,0,0,0,0,0,0
+low_contrast,c994e726-d8b6115b.jpg,bus,0,0,0,0,0,0
+low_contrast,c994e726-d8b6115b.jpg,bicycle,0,0,0,0,0,0
+low_contrast,c994e726-d8b6115b.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,c994e726-d8b6115b.jpg,traffic light,0,0,0,0,0,0
+low_contrast,c308561a-7b825f0b.jpg,car,0,4,10,0.0,0.0,0
+low_contrast,c308561a-7b825f0b.jpg,truck,0,1,0,0.0,0,0
+low_contrast,c308561a-7b825f0b.jpg,bus,0,1,0,0.0,0,0
+low_contrast,c308561a-7b825f0b.jpg,bicycle,0,0,0,0,0,0
+low_contrast,c308561a-7b825f0b.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,c308561a-7b825f0b.jpg,traffic light,0,2,5,0.0,0.0,0
+low_contrast,b3079ec6-df7b2d92.jpg,car,0,3,3,0.0,0.0,0
+low_contrast,b3079ec6-df7b2d92.jpg,truck,0,0,0,0,0,0
+low_contrast,b3079ec6-df7b2d92.jpg,bus,0,0,0,0,0,0
+low_contrast,b3079ec6-df7b2d92.jpg,bicycle,0,0,0,0,0,0
+low_contrast,b3079ec6-df7b2d92.jpg,motorcycle,0,0,1,0,0.0,0
+low_contrast,b3079ec6-df7b2d92.jpg,traffic light,0,0,0,0,0,0
+low_contrast,b2edfbf5-e0fc7810.jpg,car,0,1,5,0.0,0.0,0
+low_contrast,b2edfbf5-e0fc7810.jpg,truck,0,1,0,0.0,0,0
+low_contrast,b2edfbf5-e0fc7810.jpg,bus,0,0,0,0,0,0
+low_contrast,b2edfbf5-e0fc7810.jpg,bicycle,0,0,0,0,0,0
+low_contrast,b2edfbf5-e0fc7810.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,b2edfbf5-e0fc7810.jpg,traffic light,0,0,0,0,0,0
+low_contrast,b585f637-93030b36.jpg,car,0,10,19,0.0,0.0,0
+low_contrast,b585f637-93030b36.jpg,truck,0,0,0,0,0,0
+low_contrast,b585f637-93030b36.jpg,bus,0,0,0,0,0,0
+low_contrast,b585f637-93030b36.jpg,bicycle,0,0,0,0,0,0
+low_contrast,b585f637-93030b36.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,b585f637-93030b36.jpg,traffic light,0,0,0,0,0,0
+low_contrast,bafad57f-2e29ac87.jpg,car,0,5,12,0.0,0.0,0
+low_contrast,bafad57f-2e29ac87.jpg,truck,0,1,0,0.0,0,0
+low_contrast,bafad57f-2e29ac87.jpg,bus,0,0,0,0,0,0
+low_contrast,bafad57f-2e29ac87.jpg,bicycle,0,0,0,0,0,0
+low_contrast,bafad57f-2e29ac87.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,bafad57f-2e29ac87.jpg,traffic light,0,0,0,0,0,0
+low_contrast,bb9712ba-8ec90d89.jpg,car,0,3,9,0.0,0.0,0
+low_contrast,bb9712ba-8ec90d89.jpg,truck,0,0,0,0,0,0
+low_contrast,bb9712ba-8ec90d89.jpg,bus,0,0,0,0,0,0
+low_contrast,bb9712ba-8ec90d89.jpg,bicycle,0,0,0,0,0,0
+low_contrast,bb9712ba-8ec90d89.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,bb9712ba-8ec90d89.jpg,traffic light,0,0,4,0,0.0,0
+low_contrast,c64dd3d9-3981f6e3.jpg,car,0,5,8,0.0,0.0,0
+low_contrast,c64dd3d9-3981f6e3.jpg,truck,0,0,0,0,0,0
+low_contrast,c64dd3d9-3981f6e3.jpg,bus,0,0,0,0,0,0
+low_contrast,c64dd3d9-3981f6e3.jpg,bicycle,0,0,0,0,0,0
+low_contrast,c64dd3d9-3981f6e3.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,c64dd3d9-3981f6e3.jpg,traffic light,0,0,0,0,0,0
+low_contrast,ca17cd93-f9c06b09.jpg,car,0,5,7,0.0,0.0,0
+low_contrast,ca17cd93-f9c06b09.jpg,truck,0,0,0,0,0,0
+low_contrast,ca17cd93-f9c06b09.jpg,bus,0,0,0,0,0,0
+low_contrast,ca17cd93-f9c06b09.jpg,bicycle,0,0,0,0,0,0
+low_contrast,ca17cd93-f9c06b09.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,ca17cd93-f9c06b09.jpg,traffic light,0,0,5,0,0.0,0
+low_contrast,b2c88d3b-1c1ad881.jpg,car,0,1,7,0.0,0.0,0
+low_contrast,b2c88d3b-1c1ad881.jpg,truck,0,0,1,0,0.0,0
+low_contrast,b2c88d3b-1c1ad881.jpg,bus,0,1,1,0.0,0.0,0
+low_contrast,b2c88d3b-1c1ad881.jpg,bicycle,0,0,0,0,0,0
+low_contrast,b2c88d3b-1c1ad881.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,b2c88d3b-1c1ad881.jpg,traffic light,0,0,3,0,0.0,0
+low_contrast,c889c950-53fabe91.jpg,car,0,1,6,0.0,0.0,0
+low_contrast,c889c950-53fabe91.jpg,truck,0,0,0,0,0,0
+low_contrast,c889c950-53fabe91.jpg,bus,0,0,0,0,0,0
+low_contrast,c889c950-53fabe91.jpg,bicycle,0,0,0,0,0,0
+low_contrast,c889c950-53fabe91.jpg,motorcycle,0,0,0,0,0,0
+low_contrast,c889c950-53fabe91.jpg,traffic light,0,0,0,0,0,0
+blurred,b63b1c14-f01a2f6b.jpg,car,0,4,3,0.0,0.0,0
+blurred,b63b1c14-f01a2f6b.jpg,truck,0,0,1,0,0.0,0
+blurred,b63b1c14-f01a2f6b.jpg,bus,0,0,0,0,0,0
+blurred,b63b1c14-f01a2f6b.jpg,bicycle,0,0,0,0,0,0
+blurred,b63b1c14-f01a2f6b.jpg,motorcycle,0,0,0,0,0,0
+blurred,b63b1c14-f01a2f6b.jpg,traffic light,0,0,0,0,0,0
+blurred,b2b70230-bad4ff6e.jpg,car,1,6,20,0.14285714285714285,0.047619047619047616,0.07142857142857142
+blurred,b2b70230-bad4ff6e.jpg,truck,0,0,0,0,0,0
+blurred,b2b70230-bad4ff6e.jpg,bus,0,0,0,0,0,0
+blurred,b2b70230-bad4ff6e.jpg,bicycle,0,0,0,0,0,0
+blurred,b2b70230-bad4ff6e.jpg,motorcycle,0,0,0,0,0,0
+blurred,b2b70230-bad4ff6e.jpg,traffic light,0,0,10,0,0.0,0
+blurred,bd50478a-4eb79ba3.jpg,car,0,3,6,0.0,0.0,0
+blurred,bd50478a-4eb79ba3.jpg,truck,0,3,1,0.0,0.0,0
+blurred,bd50478a-4eb79ba3.jpg,bus,0,0,0,0,0,0
+blurred,bd50478a-4eb79ba3.jpg,bicycle,0,0,1,0,0.0,0
+blurred,bd50478a-4eb79ba3.jpg,motorcycle,0,0,0,0,0,0
+blurred,bd50478a-4eb79ba3.jpg,traffic light,0,2,4,0.0,0.0,0
+blurred,bc07d865-b2971089.jpg,car,0,2,18,0.0,0.0,0
+blurred,bc07d865-b2971089.jpg,truck,0,1,2,0.0,0.0,0
+blurred,bc07d865-b2971089.jpg,bus,0,0,0,0,0,0
+blurred,bc07d865-b2971089.jpg,bicycle,0,0,0,0,0,0
+blurred,bc07d865-b2971089.jpg,motorcycle,0,0,0,0,0,0
+blurred,bc07d865-b2971089.jpg,traffic light,0,0,3,0,0.0,0
+blurred,bb2f678a-af43ed71.jpg,car,0,6,6,0.0,0.0,0
+blurred,bb2f678a-af43ed71.jpg,truck,0,0,3,0,0.0,0
+blurred,bb2f678a-af43ed71.jpg,bus,0,0,0,0,0,0
+blurred,bb2f678a-af43ed71.jpg,bicycle,0,0,0,0,0,0
+blurred,bb2f678a-af43ed71.jpg,motorcycle,0,0,0,0,0,0
+blurred,bb2f678a-af43ed71.jpg,traffic light,0,0,2,0,0.0,0
+blurred,b764f1b2-7ce1c79f.jpg,car,0,3,7,0.0,0.0,0
+blurred,b764f1b2-7ce1c79f.jpg,truck,0,0,0,0,0,0
+blurred,b764f1b2-7ce1c79f.jpg,bus,0,0,0,0,0,0
+blurred,b764f1b2-7ce1c79f.jpg,bicycle,0,0,0,0,0,0
+blurred,b764f1b2-7ce1c79f.jpg,motorcycle,0,0,0,0,0,0
+blurred,b764f1b2-7ce1c79f.jpg,traffic light,0,1,6,0.0,0.0,0
+blurred,b5dd20c5-ed2da652.jpg,car,0,1,0,0.0,0,0
+blurred,b5dd20c5-ed2da652.jpg,truck,0,0,0,0,0,0
+blurred,b5dd20c5-ed2da652.jpg,bus,0,0,0,0,0,0
+blurred,b5dd20c5-ed2da652.jpg,bicycle,0,0,0,0,0,0
+blurred,b5dd20c5-ed2da652.jpg,motorcycle,0,0,0,0,0,0
+blurred,b5dd20c5-ed2da652.jpg,traffic light,0,0,0,0,0,0
+blurred,c7dab685-05c2f1df.jpg,car,0,2,5,0.0,0.0,0
+blurred,c7dab685-05c2f1df.jpg,truck,0,0,0,0,0,0
+blurred,c7dab685-05c2f1df.jpg,bus,0,1,0,0.0,0,0
+blurred,c7dab685-05c2f1df.jpg,bicycle,0,0,0,0,0,0
+blurred,c7dab685-05c2f1df.jpg,motorcycle,0,0,0,0,0,0
+blurred,c7dab685-05c2f1df.jpg,traffic light,0,2,10,0.0,0.0,0
+blurred,b5479087-2e92b8f5.jpg,car,0,6,12,0.0,0.0,0
+blurred,b5479087-2e92b8f5.jpg,truck,0,1,0,0.0,0,0
+blurred,b5479087-2e92b8f5.jpg,bus,0,0,0,0,0,0
+blurred,b5479087-2e92b8f5.jpg,bicycle,0,0,0,0,0,0
+blurred,b5479087-2e92b8f5.jpg,motorcycle,0,0,0,0,0,0
+blurred,b5479087-2e92b8f5.jpg,traffic light,0,0,3,0,0.0,0
+blurred,c994e726-d8b6115b.jpg,car,0,5,17,0.0,0.0,0
+blurred,c994e726-d8b6115b.jpg,truck,0,0,0,0,0,0
+blurred,c994e726-d8b6115b.jpg,bus,0,0,0,0,0,0
+blurred,c994e726-d8b6115b.jpg,bicycle,0,0,0,0,0,0
+blurred,c994e726-d8b6115b.jpg,motorcycle,0,0,0,0,0,0
+blurred,c994e726-d8b6115b.jpg,traffic light,0,0,0,0,0,0
+blurred,c308561a-7b825f0b.jpg,car,0,4,10,0.0,0.0,0
+blurred,c308561a-7b825f0b.jpg,truck,0,1,0,0.0,0,0
+blurred,c308561a-7b825f0b.jpg,bus,0,0,0,0,0,0
+blurred,c308561a-7b825f0b.jpg,bicycle,0,0,0,0,0,0
+blurred,c308561a-7b825f0b.jpg,motorcycle,0,0,0,0,0,0
+blurred,c308561a-7b825f0b.jpg,traffic light,0,2,5,0.0,0.0,0
+blurred,b3079ec6-df7b2d92.jpg,car,0,3,3,0.0,0.0,0
+blurred,b3079ec6-df7b2d92.jpg,truck,0,0,0,0,0,0
+blurred,b3079ec6-df7b2d92.jpg,bus,0,0,0,0,0,0
+blurred,b3079ec6-df7b2d92.jpg,bicycle,0,0,0,0,0,0
+blurred,b3079ec6-df7b2d92.jpg,motorcycle,0,0,1,0,0.0,0
+blurred,b3079ec6-df7b2d92.jpg,traffic light,0,0,0,0,0,0
+blurred,b2edfbf5-e0fc7810.jpg,car,0,2,5,0.0,0.0,0
+blurred,b2edfbf5-e0fc7810.jpg,truck,0,1,0,0.0,0,0
+blurred,b2edfbf5-e0fc7810.jpg,bus,0,0,0,0,0,0
+blurred,b2edfbf5-e0fc7810.jpg,bicycle,0,0,0,0,0,0
+blurred,b2edfbf5-e0fc7810.jpg,motorcycle,0,0,0,0,0,0
+blurred,b2edfbf5-e0fc7810.jpg,traffic light,0,0,0,0,0,0
+blurred,b585f637-93030b36.jpg,car,0,10,19,0.0,0.0,0
+blurred,b585f637-93030b36.jpg,truck,0,0,0,0,0,0
+blurred,b585f637-93030b36.jpg,bus,0,0,0,0,0,0
+blurred,b585f637-93030b36.jpg,bicycle,0,0,0,0,0,0
+blurred,b585f637-93030b36.jpg,motorcycle,0,0,0,0,0,0
+blurred,b585f637-93030b36.jpg,traffic light,0,0,0,0,0,0
+blurred,bafad57f-2e29ac87.jpg,car,0,5,12,0.0,0.0,0
+blurred,bafad57f-2e29ac87.jpg,truck,0,0,0,0,0,0
+blurred,bafad57f-2e29ac87.jpg,bus,0,0,0,0,0,0
+blurred,bafad57f-2e29ac87.jpg,bicycle,0,0,0,0,0,0
+blurred,bafad57f-2e29ac87.jpg,motorcycle,0,0,0,0,0,0
+blurred,bafad57f-2e29ac87.jpg,traffic light,0,0,0,0,0,0
+blurred,bb9712ba-8ec90d89.jpg,car,0,4,9,0.0,0.0,0
+blurred,bb9712ba-8ec90d89.jpg,truck,0,0,0,0,0,0
+blurred,bb9712ba-8ec90d89.jpg,bus,0,0,0,0,0,0
+blurred,bb9712ba-8ec90d89.jpg,bicycle,0,0,0,0,0,0
+blurred,bb9712ba-8ec90d89.jpg,motorcycle,0,0,0,0,0,0
+blurred,bb9712ba-8ec90d89.jpg,traffic light,0,0,4,0,0.0,0
+blurred,c64dd3d9-3981f6e3.jpg,car,0,4,8,0.0,0.0,0
+blurred,c64dd3d9-3981f6e3.jpg,truck,0,0,0,0,0,0
+blurred,c64dd3d9-3981f6e3.jpg,bus,0,0,0,0,0,0
+blurred,c64dd3d9-3981f6e3.jpg,bicycle,0,0,0,0,0,0
+blurred,c64dd3d9-3981f6e3.jpg,motorcycle,0,0,0,0,0,0
+blurred,c64dd3d9-3981f6e3.jpg,traffic light,0,0,0,0,0,0
+blurred,ca17cd93-f9c06b09.jpg,car,0,6,7,0.0,0.0,0
+blurred,ca17cd93-f9c06b09.jpg,truck,0,0,0,0,0,0
+blurred,ca17cd93-f9c06b09.jpg,bus,0,0,0,0,0,0
+blurred,ca17cd93-f9c06b09.jpg,bicycle,0,0,0,0,0,0
+blurred,ca17cd93-f9c06b09.jpg,motorcycle,0,0,0,0,0,0
+blurred,ca17cd93-f9c06b09.jpg,traffic light,0,0,5,0,0.0,0
+blurred,b2c88d3b-1c1ad881.jpg,car,0,2,7,0.0,0.0,0
+blurred,b2c88d3b-1c1ad881.jpg,truck,0,0,1,0,0.0,0
+blurred,b2c88d3b-1c1ad881.jpg,bus,0,1,1,0.0,0.0,0
+blurred,b2c88d3b-1c1ad881.jpg,bicycle,0,0,0,0,0,0
+blurred,b2c88d3b-1c1ad881.jpg,motorcycle,0,0,0,0,0,0
+blurred,b2c88d3b-1c1ad881.jpg,traffic light,0,0,3,0,0.0,0
+blurred,c889c950-53fabe91.jpg,car,0,1,6,0.0,0.0,0
+blurred,c889c950-53fabe91.jpg,truck,0,0,0,0,0,0
+blurred,c889c950-53fabe91.jpg,bus,0,0,0,0,0,0
+blurred,c889c950-53fabe91.jpg,bicycle,0,0,0,0,0,0
+blurred,c889c950-53fabe91.jpg,motorcycle,0,0,0,0,0,0
+blurred,c889c950-53fabe91.jpg,traffic light,0,0,0,0,0,0
+noisy,b63b1c14-f01a2f6b.jpg,car,0,4,3,0.0,0.0,0
+noisy,b63b1c14-f01a2f6b.jpg,truck,0,0,1,0,0.0,0
+noisy,b63b1c14-f01a2f6b.jpg,bus,0,0,0,0,0,0
+noisy,b63b1c14-f01a2f6b.jpg,bicycle,0,0,0,0,0,0
+noisy,b63b1c14-f01a2f6b.jpg,motorcycle,0,0,0,0,0,0
+noisy,b63b1c14-f01a2f6b.jpg,traffic light,0,0,0,0,0,0
+noisy,b2b70230-bad4ff6e.jpg,car,1,9,20,0.1,0.047619047619047616,0.06451612903225806
+noisy,b2b70230-bad4ff6e.jpg,truck,0,0,0,0,0,0
+noisy,b2b70230-bad4ff6e.jpg,bus,0,0,0,0,0,0
+noisy,b2b70230-bad4ff6e.jpg,bicycle,0,0,0,0,0,0
+noisy,b2b70230-bad4ff6e.jpg,motorcycle,0,0,0,0,0,0
+noisy,b2b70230-bad4ff6e.jpg,traffic light,0,0,10,0,0.0,0
+noisy,bd50478a-4eb79ba3.jpg,car,0,3,6,0.0,0.0,0
+noisy,bd50478a-4eb79ba3.jpg,truck,0,2,1,0.0,0.0,0
+noisy,bd50478a-4eb79ba3.jpg,bus,0,0,0,0,0,0
+noisy,bd50478a-4eb79ba3.jpg,bicycle,0,0,1,0,0.0,0
+noisy,bd50478a-4eb79ba3.jpg,motorcycle,0,0,0,0,0,0
+noisy,bd50478a-4eb79ba3.jpg,traffic light,0,3,4,0.0,0.0,0
+noisy,bc07d865-b2971089.jpg,car,0,1,18,0.0,0.0,0
+noisy,bc07d865-b2971089.jpg,truck,0,1,2,0.0,0.0,0
+noisy,bc07d865-b2971089.jpg,bus,0,0,0,0,0,0
+noisy,bc07d865-b2971089.jpg,bicycle,0,0,0,0,0,0
+noisy,bc07d865-b2971089.jpg,motorcycle,0,0,0,0,0,0
+noisy,bc07d865-b2971089.jpg,traffic light,0,0,3,0,0.0,0
+noisy,bb2f678a-af43ed71.jpg,car,0,6,6,0.0,0.0,0
+noisy,bb2f678a-af43ed71.jpg,truck,0,0,3,0,0.0,0
+noisy,bb2f678a-af43ed71.jpg,bus,0,0,0,0,0,0
+noisy,bb2f678a-af43ed71.jpg,bicycle,0,0,0,0,0,0
+noisy,bb2f678a-af43ed71.jpg,motorcycle,0,0,0,0,0,0
+noisy,bb2f678a-af43ed71.jpg,traffic light,0,0,2,0,0.0,0
+noisy,b764f1b2-7ce1c79f.jpg,car,0,3,7,0.0,0.0,0
+noisy,b764f1b2-7ce1c79f.jpg,truck,0,0,0,0,0,0
+noisy,b764f1b2-7ce1c79f.jpg,bus,0,0,0,0,0,0
+noisy,b764f1b2-7ce1c79f.jpg,bicycle,0,0,0,0,0,0
+noisy,b764f1b2-7ce1c79f.jpg,motorcycle,0,0,0,0,0,0
+noisy,b764f1b2-7ce1c79f.jpg,traffic light,0,1,6,0.0,0.0,0
+noisy,b5dd20c5-ed2da652.jpg,car,0,0,0,0,0,0
+noisy,b5dd20c5-ed2da652.jpg,truck,0,0,0,0,0,0
+noisy,b5dd20c5-ed2da652.jpg,bus,0,0,0,0,0,0
+noisy,b5dd20c5-ed2da652.jpg,bicycle,0,0,0,0,0,0
+noisy,b5dd20c5-ed2da652.jpg,motorcycle,0,0,0,0,0,0
+noisy,b5dd20c5-ed2da652.jpg,traffic light,0,0,0,0,0,0
+noisy,c7dab685-05c2f1df.jpg,car,0,2,5,0.0,0.0,0
+noisy,c7dab685-05c2f1df.jpg,truck,0,1,0,0.0,0,0
+noisy,c7dab685-05c2f1df.jpg,bus,0,0,0,0,0,0
+noisy,c7dab685-05c2f1df.jpg,bicycle,0,0,0,0,0,0
+noisy,c7dab685-05c2f1df.jpg,motorcycle,0,0,0,0,0,0
+noisy,c7dab685-05c2f1df.jpg,traffic light,0,3,10,0.0,0.0,0
+noisy,b5479087-2e92b8f5.jpg,car,0,2,12,0.0,0.0,0
+noisy,b5479087-2e92b8f5.jpg,truck,0,0,0,0,0,0
+noisy,b5479087-2e92b8f5.jpg,bus,0,0,0,0,0,0
+noisy,b5479087-2e92b8f5.jpg,bicycle,0,0,0,0,0,0
+noisy,b5479087-2e92b8f5.jpg,motorcycle,0,0,0,0,0,0
+noisy,b5479087-2e92b8f5.jpg,traffic light,0,0,3,0,0.0,0
+noisy,c994e726-d8b6115b.jpg,car,0,2,17,0.0,0.0,0
+noisy,c994e726-d8b6115b.jpg,truck,0,0,0,0,0,0
+noisy,c994e726-d8b6115b.jpg,bus,0,0,0,0,0,0
+noisy,c994e726-d8b6115b.jpg,bicycle,0,0,0,0,0,0
+noisy,c994e726-d8b6115b.jpg,motorcycle,0,0,0,0,0,0
+noisy,c994e726-d8b6115b.jpg,traffic light,0,0,0,0,0,0
+noisy,c308561a-7b825f0b.jpg,car,0,4,10,0.0,0.0,0
+noisy,c308561a-7b825f0b.jpg,truck,0,2,0,0.0,0,0
+noisy,c308561a-7b825f0b.jpg,bus,0,0,0,0,0,0
+noisy,c308561a-7b825f0b.jpg,bicycle,0,0,0,0,0,0
+noisy,c308561a-7b825f0b.jpg,motorcycle,0,0,0,0,0,0
+noisy,c308561a-7b825f0b.jpg,traffic light,0,2,5,0.0,0.0,0
+noisy,b3079ec6-df7b2d92.jpg,car,0,3,3,0.0,0.0,0
+noisy,b3079ec6-df7b2d92.jpg,truck,0,0,0,0,0,0
+noisy,b3079ec6-df7b2d92.jpg,bus,0,0,0,0,0,0
+noisy,b3079ec6-df7b2d92.jpg,bicycle,0,0,0,0,0,0
+noisy,b3079ec6-df7b2d92.jpg,motorcycle,0,0,1,0,0.0,0
+noisy,b3079ec6-df7b2d92.jpg,traffic light,0,0,0,0,0,0
+noisy,b2edfbf5-e0fc7810.jpg,car,0,1,5,0.0,0.0,0
+noisy,b2edfbf5-e0fc7810.jpg,truck,0,2,0,0.0,0,0
+noisy,b2edfbf5-e0fc7810.jpg,bus,0,0,0,0,0,0
+noisy,b2edfbf5-e0fc7810.jpg,bicycle,0,0,0,0,0,0
+noisy,b2edfbf5-e0fc7810.jpg,motorcycle,0,0,0,0,0,0
+noisy,b2edfbf5-e0fc7810.jpg,traffic light,0,0,0,0,0,0
+noisy,b585f637-93030b36.jpg,car,0,11,19,0.0,0.0,0
+noisy,b585f637-93030b36.jpg,truck,0,0,0,0,0,0
+noisy,b585f637-93030b36.jpg,bus,0,0,0,0,0,0
+noisy,b585f637-93030b36.jpg,bicycle,0,0,0,0,0,0
+noisy,b585f637-93030b36.jpg,motorcycle,0,0,0,0,0,0
+noisy,b585f637-93030b36.jpg,traffic light,0,0,0,0,0,0
+noisy,bafad57f-2e29ac87.jpg,car,0,5,12,0.0,0.0,0
+noisy,bafad57f-2e29ac87.jpg,truck,0,0,0,0,0,0
+noisy,bafad57f-2e29ac87.jpg,bus,0,0,0,0,0,0
+noisy,bafad57f-2e29ac87.jpg,bicycle,0,0,0,0,0,0
+noisy,bafad57f-2e29ac87.jpg,motorcycle,0,0,0,0,0,0
+noisy,bafad57f-2e29ac87.jpg,traffic light,0,0,0,0,0,0
+noisy,bb9712ba-8ec90d89.jpg,car,0,4,9,0.0,0.0,0
+noisy,bb9712ba-8ec90d89.jpg,truck,0,0,0,0,0,0
+noisy,bb9712ba-8ec90d89.jpg,bus,0,0,0,0,0,0
+noisy,bb9712ba-8ec90d89.jpg,bicycle,0,0,0,0,0,0
+noisy,bb9712ba-8ec90d89.jpg,motorcycle,0,0,0,0,0,0
+noisy,bb9712ba-8ec90d89.jpg,traffic light,0,0,4,0,0.0,0
+noisy,c64dd3d9-3981f6e3.jpg,car,0,4,8,0.0,0.0,0
+noisy,c64dd3d9-3981f6e3.jpg,truck,0,0,0,0,0,0
+noisy,c64dd3d9-3981f6e3.jpg,bus,0,0,0,0,0,0
+noisy,c64dd3d9-3981f6e3.jpg,bicycle,0,0,0,0,0,0
+noisy,c64dd3d9-3981f6e3.jpg,motorcycle,0,0,0,0,0,0
+noisy,c64dd3d9-3981f6e3.jpg,traffic light,0,0,0,0,0,0
+noisy,ca17cd93-f9c06b09.jpg,car,0,5,7,0.0,0.0,0
+noisy,ca17cd93-f9c06b09.jpg,truck,0,0,0,0,0,0
+noisy,ca17cd93-f9c06b09.jpg,bus,0,0,0,0,0,0
+noisy,ca17cd93-f9c06b09.jpg,bicycle,0,0,0,0,0,0
+noisy,ca17cd93-f9c06b09.jpg,motorcycle,0,0,0,0,0,0
+noisy,ca17cd93-f9c06b09.jpg,traffic light,0,0,5,0,0.0,0
+noisy,b2c88d3b-1c1ad881.jpg,car,0,1,7,0.0,0.0,0
+noisy,b2c88d3b-1c1ad881.jpg,truck,0,1,1,0.0,0.0,0
+noisy,b2c88d3b-1c1ad881.jpg,bus,0,1,1,0.0,0.0,0
+noisy,b2c88d3b-1c1ad881.jpg,bicycle,0,0,0,0,0,0
+noisy,b2c88d3b-1c1ad881.jpg,motorcycle,0,0,0,0,0,0
+noisy,b2c88d3b-1c1ad881.jpg,traffic light,0,1,3,0.0,0.0,0
+noisy,c889c950-53fabe91.jpg,car,0,1,6,0.0,0.0,0
+noisy,c889c950-53fabe91.jpg,truck,0,0,0,0,0,0
+noisy,c889c950-53fabe91.jpg,bus,0,0,0,0,0,0
+noisy,c889c950-53fabe91.jpg,bicycle,0,0,0,0,0,0
+noisy,c889c950-53fabe91.jpg,motorcycle,0,0,0,0,0,0
+noisy,c889c950-53fabe91.jpg,traffic light,0,0,0,0,0,0

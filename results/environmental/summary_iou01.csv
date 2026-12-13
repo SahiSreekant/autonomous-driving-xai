@@ -1,0 +1,31 @@
+Condition,Class,TP,FP,FN,Precision,Recall,F1
+blurred,bicycle,0,0,1,0,0.0,0
+blurred,bus,1,1,0,0.5,1.0,0.6667
+blurred,car,65,15,116,0.8125,0.3591,0.4981
+blurred,motorcycle,0,0,1,0,0.0,0
+blurred,traffic light,7,0,48,1.0,0.1273,0.2258
+blurred,truck,1,6,7,0.1429,0.125,0.1333
+dark,bicycle,0,0,1,0,0.0,0
+dark,bus,1,1,0,0.5,1.0,0.6667
+dark,car,61,10,120,0.8592,0.337,0.4841
+dark,motorcycle,0,0,1,0,0.0,0
+dark,traffic light,8,0,47,1.0,0.1455,0.254
+dark,truck,2,7,6,0.2222,0.25,0.2353
+low_contrast,bicycle,0,0,1,0,0.0,0
+low_contrast,bus,1,2,0,0.3333,1.0,0.5
+low_contrast,car,60,9,121,0.8696,0.3315,0.48
+low_contrast,motorcycle,0,0,1,0,0.0,0
+low_contrast,traffic light,8,0,47,1.0,0.1455,0.254
+low_contrast,truck,2,7,6,0.2222,0.25,0.2353
+noisy,bicycle,0,0,1,0,0.0,0
+noisy,bus,1,0,0,1.0,1.0,1.0
+noisy,car,64,8,117,0.8889,0.3536,0.5059
+noisy,motorcycle,0,0,1,0,0.0,0
+noisy,traffic light,8,2,47,0.8,0.1455,0.2462
+noisy,truck,2,7,6,0.2222,0.25,0.2353
+original,bicycle,0,0,1,0,0.0,0
+original,bus,1,1,0,0.5,1.0,0.6667
+original,car,64,11,117,0.8533,0.3536,0.5
+original,motorcycle,0,0,1,0,0.0,0
+original,traffic light,8,2,47,0.8,0.1455,0.2462
+original,truck,2,7,6,0.2222,0.25,0.2353
