@@ -1,0 +1,1441 @@
+experiment,condition,iou_threshold,image,class,TP,FP,FN,Precision,Recall,F1,source_file
+baseline,baseline,0.1,b63b1c14-f01a2f6b.jpg,car,3,1,0,0.75,1.0,0.8571428571428571,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b63b1c14-f01a2f6b.jpg,truck,0,0,1,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b63b1c14-f01a2f6b.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b63b1c14-f01a2f6b.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b63b1c14-f01a2f6b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b63b1c14-f01a2f6b.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2b70230-bad4ff6e.jpg,car,6,0,15,1.0,0.2857142857142857,0.4444444444444445,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2b70230-bad4ff6e.jpg,truck,0,1,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2b70230-bad4ff6e.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2b70230-bad4ff6e.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2b70230-bad4ff6e.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2b70230-bad4ff6e.jpg,traffic light,0,0,10,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bd50478a-4eb79ba3.jpg,car,3,0,3,1.0,0.5,0.6666666666666666,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bd50478a-4eb79ba3.jpg,truck,1,2,0,0.3333333333333333,1.0,0.5,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bd50478a-4eb79ba3.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bd50478a-4eb79ba3.jpg,bicycle,0,0,1,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bd50478a-4eb79ba3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bd50478a-4eb79ba3.jpg,traffic light,2,2,2,0.5,0.5,0.5,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bc07d865-b2971089.jpg,car,1,0,17,1.0,0.05555555555555555,0.10526315789473684,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bc07d865-b2971089.jpg,truck,1,0,1,1.0,0.5,0.6666666666666666,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bc07d865-b2971089.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bc07d865-b2971089.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bc07d865-b2971089.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bc07d865-b2971089.jpg,traffic light,0,0,3,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bb2f678a-af43ed71.jpg,car,5,1,1,0.8333333333333334,0.8333333333333334,0.8333333333333334,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bb2f678a-af43ed71.jpg,truck,0,0,3,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bb2f678a-af43ed71.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bb2f678a-af43ed71.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bb2f678a-af43ed71.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bb2f678a-af43ed71.jpg,traffic light,0,0,2,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b764f1b2-7ce1c79f.jpg,car,2,1,5,0.6666666666666666,0.2857142857142857,0.4,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b764f1b2-7ce1c79f.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b764f1b2-7ce1c79f.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b764f1b2-7ce1c79f.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b764f1b2-7ce1c79f.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b764f1b2-7ce1c79f.jpg,traffic light,1,0,5,1.0,0.16666666666666666,0.2857142857142857,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b5dd20c5-ed2da652.jpg,car,0,1,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b5dd20c5-ed2da652.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b5dd20c5-ed2da652.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b5dd20c5-ed2da652.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b5dd20c5-ed2da652.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b5dd20c5-ed2da652.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c7dab685-05c2f1df.jpg,car,2,1,3,0.6666666666666666,0.4,0.5,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c7dab685-05c2f1df.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c7dab685-05c2f1df.jpg,bus,0,1,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c7dab685-05c2f1df.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c7dab685-05c2f1df.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c7dab685-05c2f1df.jpg,traffic light,3,0,7,1.0,0.3,0.4615384615384615,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b5479087-2e92b8f5.jpg,car,3,1,9,0.75,0.25,0.375,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b5479087-2e92b8f5.jpg,truck,0,1,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b5479087-2e92b8f5.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b5479087-2e92b8f5.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b5479087-2e92b8f5.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b5479087-2e92b8f5.jpg,traffic light,0,0,3,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c994e726-d8b6115b.jpg,car,4,1,13,0.8,0.23529411764705882,0.3636363636363636,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c994e726-d8b6115b.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c994e726-d8b6115b.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c994e726-d8b6115b.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c994e726-d8b6115b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c994e726-d8b6115b.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c308561a-7b825f0b.jpg,car,3,0,7,1.0,0.3,0.4615384615384615,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c308561a-7b825f0b.jpg,truck,0,1,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c308561a-7b825f0b.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c308561a-7b825f0b.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c308561a-7b825f0b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c308561a-7b825f0b.jpg,traffic light,2,0,3,1.0,0.4,0.5714285714285715,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b3079ec6-df7b2d92.jpg,car,2,1,1,0.6666666666666666,0.6666666666666666,0.6666666666666666,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b3079ec6-df7b2d92.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b3079ec6-df7b2d92.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b3079ec6-df7b2d92.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b3079ec6-df7b2d92.jpg,motorcycle,0,0,1,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b3079ec6-df7b2d92.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2edfbf5-e0fc7810.jpg,car,1,0,4,1.0,0.2,0.33333333333333337,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2edfbf5-e0fc7810.jpg,truck,0,1,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2edfbf5-e0fc7810.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2edfbf5-e0fc7810.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2edfbf5-e0fc7810.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2edfbf5-e0fc7810.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b585f637-93030b36.jpg,car,9,1,10,0.9,0.47368421052631576,0.6206896551724138,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b585f637-93030b36.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b585f637-93030b36.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b585f637-93030b36.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b585f637-93030b36.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b585f637-93030b36.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bafad57f-2e29ac87.jpg,car,6,0,6,1.0,0.5,0.6666666666666666,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bafad57f-2e29ac87.jpg,truck,0,1,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bafad57f-2e29ac87.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bafad57f-2e29ac87.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bafad57f-2e29ac87.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bafad57f-2e29ac87.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bb9712ba-8ec90d89.jpg,car,5,0,4,1.0,0.5555555555555556,0.7142857142857143,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bb9712ba-8ec90d89.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bb9712ba-8ec90d89.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bb9712ba-8ec90d89.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bb9712ba-8ec90d89.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,bb9712ba-8ec90d89.jpg,traffic light,0,0,4,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c64dd3d9-3981f6e3.jpg,car,4,0,4,1.0,0.5,0.6666666666666666,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c64dd3d9-3981f6e3.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c64dd3d9-3981f6e3.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c64dd3d9-3981f6e3.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c64dd3d9-3981f6e3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c64dd3d9-3981f6e3.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,ca17cd93-f9c06b09.jpg,car,3,3,4,0.5,0.42857142857142855,0.4615384615384615,baseline_metrics_iou01.csv
+baseline,baseline,0.1,ca17cd93-f9c06b09.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,ca17cd93-f9c06b09.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,ca17cd93-f9c06b09.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,ca17cd93-f9c06b09.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,ca17cd93-f9c06b09.jpg,traffic light,0,0,5,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2c88d3b-1c1ad881.jpg,car,1,0,6,1.0,0.14285714285714285,0.25,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2c88d3b-1c1ad881.jpg,truck,0,0,1,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2c88d3b-1c1ad881.jpg,bus,1,0,0,1.0,1.0,1.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2c88d3b-1c1ad881.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2c88d3b-1c1ad881.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,b2c88d3b-1c1ad881.jpg,traffic light,0,0,3,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c889c950-53fabe91.jpg,car,1,0,5,1.0,0.16666666666666666,0.2857142857142857,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c889c950-53fabe91.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c889c950-53fabe91.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c889c950-53fabe91.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c889c950-53fabe91.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.1,c889c950-53fabe91.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou01.csv
+baseline,baseline,0.5,b63b1c14-f01a2f6b.jpg,car,0,4,3,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b63b1c14-f01a2f6b.jpg,truck,0,0,1,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b63b1c14-f01a2f6b.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b63b1c14-f01a2f6b.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b63b1c14-f01a2f6b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b63b1c14-f01a2f6b.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2b70230-bad4ff6e.jpg,car,1,5,20,0.16666666666666666,0.047619047619047616,0.07407407407407407,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2b70230-bad4ff6e.jpg,truck,0,1,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2b70230-bad4ff6e.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2b70230-bad4ff6e.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2b70230-bad4ff6e.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2b70230-bad4ff6e.jpg,traffic light,0,0,10,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bd50478a-4eb79ba3.jpg,car,0,3,6,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bd50478a-4eb79ba3.jpg,truck,0,3,1,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bd50478a-4eb79ba3.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bd50478a-4eb79ba3.jpg,bicycle,0,0,1,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bd50478a-4eb79ba3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bd50478a-4eb79ba3.jpg,traffic light,0,4,4,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bc07d865-b2971089.jpg,car,0,1,18,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bc07d865-b2971089.jpg,truck,0,1,2,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bc07d865-b2971089.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bc07d865-b2971089.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bc07d865-b2971089.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bc07d865-b2971089.jpg,traffic light,0,0,3,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bb2f678a-af43ed71.jpg,car,0,6,6,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bb2f678a-af43ed71.jpg,truck,0,0,3,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bb2f678a-af43ed71.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bb2f678a-af43ed71.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bb2f678a-af43ed71.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bb2f678a-af43ed71.jpg,traffic light,0,0,2,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b764f1b2-7ce1c79f.jpg,car,0,3,7,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b764f1b2-7ce1c79f.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b764f1b2-7ce1c79f.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b764f1b2-7ce1c79f.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b764f1b2-7ce1c79f.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b764f1b2-7ce1c79f.jpg,traffic light,0,1,6,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b5dd20c5-ed2da652.jpg,car,0,1,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b5dd20c5-ed2da652.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b5dd20c5-ed2da652.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b5dd20c5-ed2da652.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b5dd20c5-ed2da652.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b5dd20c5-ed2da652.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c7dab685-05c2f1df.jpg,car,0,3,5,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c7dab685-05c2f1df.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c7dab685-05c2f1df.jpg,bus,0,1,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c7dab685-05c2f1df.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c7dab685-05c2f1df.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c7dab685-05c2f1df.jpg,traffic light,0,3,10,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b5479087-2e92b8f5.jpg,car,0,4,12,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b5479087-2e92b8f5.jpg,truck,0,1,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b5479087-2e92b8f5.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b5479087-2e92b8f5.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b5479087-2e92b8f5.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b5479087-2e92b8f5.jpg,traffic light,0,0,3,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c994e726-d8b6115b.jpg,car,0,5,17,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c994e726-d8b6115b.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c994e726-d8b6115b.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c994e726-d8b6115b.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c994e726-d8b6115b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c994e726-d8b6115b.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c308561a-7b825f0b.jpg,car,0,3,10,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c308561a-7b825f0b.jpg,truck,0,1,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c308561a-7b825f0b.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c308561a-7b825f0b.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c308561a-7b825f0b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c308561a-7b825f0b.jpg,traffic light,0,2,5,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b3079ec6-df7b2d92.jpg,car,0,3,3,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b3079ec6-df7b2d92.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b3079ec6-df7b2d92.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b3079ec6-df7b2d92.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b3079ec6-df7b2d92.jpg,motorcycle,0,0,1,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b3079ec6-df7b2d92.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2edfbf5-e0fc7810.jpg,car,0,1,5,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2edfbf5-e0fc7810.jpg,truck,0,1,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2edfbf5-e0fc7810.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2edfbf5-e0fc7810.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2edfbf5-e0fc7810.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2edfbf5-e0fc7810.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b585f637-93030b36.jpg,car,0,10,19,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b585f637-93030b36.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b585f637-93030b36.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b585f637-93030b36.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b585f637-93030b36.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b585f637-93030b36.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bafad57f-2e29ac87.jpg,car,0,6,12,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bafad57f-2e29ac87.jpg,truck,0,1,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bafad57f-2e29ac87.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bafad57f-2e29ac87.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bafad57f-2e29ac87.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bafad57f-2e29ac87.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bb9712ba-8ec90d89.jpg,car,0,5,9,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bb9712ba-8ec90d89.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bb9712ba-8ec90d89.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bb9712ba-8ec90d89.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bb9712ba-8ec90d89.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,bb9712ba-8ec90d89.jpg,traffic light,0,0,4,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c64dd3d9-3981f6e3.jpg,car,0,4,8,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c64dd3d9-3981f6e3.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c64dd3d9-3981f6e3.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c64dd3d9-3981f6e3.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c64dd3d9-3981f6e3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c64dd3d9-3981f6e3.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,ca17cd93-f9c06b09.jpg,car,0,6,7,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,ca17cd93-f9c06b09.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,ca17cd93-f9c06b09.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,ca17cd93-f9c06b09.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,ca17cd93-f9c06b09.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,ca17cd93-f9c06b09.jpg,traffic light,0,0,5,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2c88d3b-1c1ad881.jpg,car,0,1,7,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2c88d3b-1c1ad881.jpg,truck,0,0,1,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2c88d3b-1c1ad881.jpg,bus,0,1,1,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2c88d3b-1c1ad881.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2c88d3b-1c1ad881.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,b2c88d3b-1c1ad881.jpg,traffic light,0,0,3,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c889c950-53fabe91.jpg,car,0,1,6,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c889c950-53fabe91.jpg,truck,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c889c950-53fabe91.jpg,bus,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c889c950-53fabe91.jpg,bicycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c889c950-53fabe91.jpg,motorcycle,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+baseline,baseline,0.5,c889c950-53fabe91.jpg,traffic light,0,0,0,0.0,0.0,0.0,baseline_metrics_iou05.csv
+environmental,original,0.1,b63b1c14-f01a2f6b.jpg,car,3,1,0,0.75,1.0,0.8571428571428571,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b63b1c14-f01a2f6b.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b63b1c14-f01a2f6b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b63b1c14-f01a2f6b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b63b1c14-f01a2f6b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b63b1c14-f01a2f6b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2b70230-bad4ff6e.jpg,car,6,0,15,1.0,0.2857142857142857,0.4444444444444445,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2b70230-bad4ff6e.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2b70230-bad4ff6e.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2b70230-bad4ff6e.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2b70230-bad4ff6e.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2b70230-bad4ff6e.jpg,traffic light,0,0,10,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bd50478a-4eb79ba3.jpg,car,3,0,3,1.0,0.5,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bd50478a-4eb79ba3.jpg,truck,1,2,0,0.3333333333333333,1.0,0.5,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bd50478a-4eb79ba3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bd50478a-4eb79ba3.jpg,bicycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bd50478a-4eb79ba3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bd50478a-4eb79ba3.jpg,traffic light,2,2,2,0.5,0.5,0.5,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bc07d865-b2971089.jpg,car,1,0,17,1.0,0.05555555555555555,0.10526315789473684,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bc07d865-b2971089.jpg,truck,1,0,1,1.0,0.5,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bc07d865-b2971089.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bc07d865-b2971089.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bc07d865-b2971089.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bc07d865-b2971089.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bb2f678a-af43ed71.jpg,car,5,1,1,0.8333333333333334,0.8333333333333334,0.8333333333333334,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bb2f678a-af43ed71.jpg,truck,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bb2f678a-af43ed71.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bb2f678a-af43ed71.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bb2f678a-af43ed71.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bb2f678a-af43ed71.jpg,traffic light,0,0,2,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b764f1b2-7ce1c79f.jpg,car,2,1,5,0.6666666666666666,0.2857142857142857,0.4,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b764f1b2-7ce1c79f.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b764f1b2-7ce1c79f.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b764f1b2-7ce1c79f.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b764f1b2-7ce1c79f.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b764f1b2-7ce1c79f.jpg,traffic light,1,0,5,1.0,0.16666666666666666,0.2857142857142857,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b5dd20c5-ed2da652.jpg,car,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b5dd20c5-ed2da652.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b5dd20c5-ed2da652.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b5dd20c5-ed2da652.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b5dd20c5-ed2da652.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b5dd20c5-ed2da652.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c7dab685-05c2f1df.jpg,car,2,1,3,0.6666666666666666,0.4,0.5,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c7dab685-05c2f1df.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c7dab685-05c2f1df.jpg,bus,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c7dab685-05c2f1df.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c7dab685-05c2f1df.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c7dab685-05c2f1df.jpg,traffic light,3,0,7,1.0,0.3,0.4615384615384615,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b5479087-2e92b8f5.jpg,car,3,0,9,1.0,0.25,0.4,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b5479087-2e92b8f5.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b5479087-2e92b8f5.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b5479087-2e92b8f5.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b5479087-2e92b8f5.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b5479087-2e92b8f5.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c994e726-d8b6115b.jpg,car,4,1,13,0.8,0.23529411764705882,0.3636363636363636,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c994e726-d8b6115b.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c994e726-d8b6115b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c994e726-d8b6115b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c994e726-d8b6115b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c994e726-d8b6115b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c308561a-7b825f0b.jpg,car,3,0,7,1.0,0.3,0.4615384615384615,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c308561a-7b825f0b.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c308561a-7b825f0b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c308561a-7b825f0b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c308561a-7b825f0b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c308561a-7b825f0b.jpg,traffic light,2,0,3,1.0,0.4,0.5714285714285715,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b3079ec6-df7b2d92.jpg,car,2,1,1,0.6666666666666666,0.6666666666666666,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b3079ec6-df7b2d92.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b3079ec6-df7b2d92.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b3079ec6-df7b2d92.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b3079ec6-df7b2d92.jpg,motorcycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b3079ec6-df7b2d92.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2edfbf5-e0fc7810.jpg,car,1,0,4,1.0,0.2,0.33333333333333337,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2edfbf5-e0fc7810.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2edfbf5-e0fc7810.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2edfbf5-e0fc7810.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2edfbf5-e0fc7810.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2edfbf5-e0fc7810.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b585f637-93030b36.jpg,car,9,1,10,0.9,0.47368421052631576,0.6206896551724138,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b585f637-93030b36.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b585f637-93030b36.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b585f637-93030b36.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b585f637-93030b36.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b585f637-93030b36.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bafad57f-2e29ac87.jpg,car,6,0,6,1.0,0.5,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bafad57f-2e29ac87.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bafad57f-2e29ac87.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bafad57f-2e29ac87.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bafad57f-2e29ac87.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bafad57f-2e29ac87.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bb9712ba-8ec90d89.jpg,car,5,0,4,1.0,0.5555555555555556,0.7142857142857143,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bb9712ba-8ec90d89.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bb9712ba-8ec90d89.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bb9712ba-8ec90d89.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bb9712ba-8ec90d89.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,bb9712ba-8ec90d89.jpg,traffic light,0,0,4,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c64dd3d9-3981f6e3.jpg,car,4,0,4,1.0,0.5,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c64dd3d9-3981f6e3.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c64dd3d9-3981f6e3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c64dd3d9-3981f6e3.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c64dd3d9-3981f6e3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c64dd3d9-3981f6e3.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,ca17cd93-f9c06b09.jpg,car,3,3,4,0.5,0.42857142857142855,0.4615384615384615,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,ca17cd93-f9c06b09.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,ca17cd93-f9c06b09.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,ca17cd93-f9c06b09.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,ca17cd93-f9c06b09.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,ca17cd93-f9c06b09.jpg,traffic light,0,0,5,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2c88d3b-1c1ad881.jpg,car,1,0,6,1.0,0.14285714285714285,0.25,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2c88d3b-1c1ad881.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2c88d3b-1c1ad881.jpg,bus,1,0,0,1.0,1.0,1.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2c88d3b-1c1ad881.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2c88d3b-1c1ad881.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,b2c88d3b-1c1ad881.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c889c950-53fabe91.jpg,car,1,0,5,1.0,0.16666666666666666,0.2857142857142857,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c889c950-53fabe91.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c889c950-53fabe91.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c889c950-53fabe91.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c889c950-53fabe91.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.1,c889c950-53fabe91.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b63b1c14-f01a2f6b.jpg,car,3,1,0,0.75,1.0,0.8571428571428571,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b63b1c14-f01a2f6b.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b63b1c14-f01a2f6b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b63b1c14-f01a2f6b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b63b1c14-f01a2f6b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b63b1c14-f01a2f6b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2b70230-bad4ff6e.jpg,car,7,0,14,1.0,0.3333333333333333,0.5,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2b70230-bad4ff6e.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2b70230-bad4ff6e.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2b70230-bad4ff6e.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2b70230-bad4ff6e.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2b70230-bad4ff6e.jpg,traffic light,0,0,10,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bd50478a-4eb79ba3.jpg,car,3,0,3,1.0,0.5,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bd50478a-4eb79ba3.jpg,truck,1,1,0,0.5,1.0,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bd50478a-4eb79ba3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bd50478a-4eb79ba3.jpg,bicycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bd50478a-4eb79ba3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bd50478a-4eb79ba3.jpg,traffic light,2,0,2,1.0,0.5,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bc07d865-b2971089.jpg,car,1,0,17,1.0,0.05555555555555555,0.10526315789473684,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bc07d865-b2971089.jpg,truck,1,0,1,1.0,0.5,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bc07d865-b2971089.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bc07d865-b2971089.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bc07d865-b2971089.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bc07d865-b2971089.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bb2f678a-af43ed71.jpg,car,5,1,1,0.8333333333333334,0.8333333333333334,0.8333333333333334,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bb2f678a-af43ed71.jpg,truck,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bb2f678a-af43ed71.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bb2f678a-af43ed71.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bb2f678a-af43ed71.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bb2f678a-af43ed71.jpg,traffic light,0,0,2,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b764f1b2-7ce1c79f.jpg,car,2,1,5,0.6666666666666666,0.2857142857142857,0.4,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b764f1b2-7ce1c79f.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b764f1b2-7ce1c79f.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b764f1b2-7ce1c79f.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b764f1b2-7ce1c79f.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b764f1b2-7ce1c79f.jpg,traffic light,1,0,5,1.0,0.16666666666666666,0.2857142857142857,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b5dd20c5-ed2da652.jpg,car,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b5dd20c5-ed2da652.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b5dd20c5-ed2da652.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b5dd20c5-ed2da652.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b5dd20c5-ed2da652.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b5dd20c5-ed2da652.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c7dab685-05c2f1df.jpg,car,1,1,4,0.5,0.2,0.28571428571428575,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c7dab685-05c2f1df.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c7dab685-05c2f1df.jpg,bus,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c7dab685-05c2f1df.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c7dab685-05c2f1df.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c7dab685-05c2f1df.jpg,traffic light,3,0,7,1.0,0.3,0.4615384615384615,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b5479087-2e92b8f5.jpg,car,2,0,10,1.0,0.16666666666666666,0.2857142857142857,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b5479087-2e92b8f5.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b5479087-2e92b8f5.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b5479087-2e92b8f5.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b5479087-2e92b8f5.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b5479087-2e92b8f5.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c994e726-d8b6115b.jpg,car,2,0,15,1.0,0.11764705882352941,0.21052631578947367,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c994e726-d8b6115b.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c994e726-d8b6115b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c994e726-d8b6115b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c994e726-d8b6115b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c994e726-d8b6115b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c308561a-7b825f0b.jpg,car,4,0,6,1.0,0.4,0.5714285714285715,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c308561a-7b825f0b.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c308561a-7b825f0b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c308561a-7b825f0b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c308561a-7b825f0b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c308561a-7b825f0b.jpg,traffic light,2,0,3,1.0,0.4,0.5714285714285715,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b3079ec6-df7b2d92.jpg,car,2,1,1,0.6666666666666666,0.6666666666666666,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b3079ec6-df7b2d92.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b3079ec6-df7b2d92.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b3079ec6-df7b2d92.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b3079ec6-df7b2d92.jpg,motorcycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b3079ec6-df7b2d92.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2edfbf5-e0fc7810.jpg,car,1,0,4,1.0,0.2,0.33333333333333337,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2edfbf5-e0fc7810.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2edfbf5-e0fc7810.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2edfbf5-e0fc7810.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2edfbf5-e0fc7810.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2edfbf5-e0fc7810.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b585f637-93030b36.jpg,car,9,1,10,0.9,0.47368421052631576,0.6206896551724138,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b585f637-93030b36.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b585f637-93030b36.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b585f637-93030b36.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b585f637-93030b36.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b585f637-93030b36.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bafad57f-2e29ac87.jpg,car,5,0,7,1.0,0.4166666666666667,0.5882352941176471,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bafad57f-2e29ac87.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bafad57f-2e29ac87.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bafad57f-2e29ac87.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bafad57f-2e29ac87.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bafad57f-2e29ac87.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bb9712ba-8ec90d89.jpg,car,5,0,4,1.0,0.5555555555555556,0.7142857142857143,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bb9712ba-8ec90d89.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bb9712ba-8ec90d89.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bb9712ba-8ec90d89.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bb9712ba-8ec90d89.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,bb9712ba-8ec90d89.jpg,traffic light,0,0,4,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c64dd3d9-3981f6e3.jpg,car,4,1,4,0.8,0.5,0.6153846153846154,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c64dd3d9-3981f6e3.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c64dd3d9-3981f6e3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c64dd3d9-3981f6e3.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c64dd3d9-3981f6e3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c64dd3d9-3981f6e3.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,ca17cd93-f9c06b09.jpg,car,3,3,4,0.5,0.42857142857142855,0.4615384615384615,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,ca17cd93-f9c06b09.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,ca17cd93-f9c06b09.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,ca17cd93-f9c06b09.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,ca17cd93-f9c06b09.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,ca17cd93-f9c06b09.jpg,traffic light,0,0,5,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2c88d3b-1c1ad881.jpg,car,1,0,6,1.0,0.14285714285714285,0.25,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2c88d3b-1c1ad881.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2c88d3b-1c1ad881.jpg,bus,1,0,0,1.0,1.0,1.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2c88d3b-1c1ad881.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2c88d3b-1c1ad881.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,b2c88d3b-1c1ad881.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c889c950-53fabe91.jpg,car,1,0,5,1.0,0.16666666666666666,0.2857142857142857,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c889c950-53fabe91.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c889c950-53fabe91.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c889c950-53fabe91.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c889c950-53fabe91.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,dark,0.1,c889c950-53fabe91.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b63b1c14-f01a2f6b.jpg,car,3,1,0,0.75,1.0,0.8571428571428571,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b63b1c14-f01a2f6b.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b63b1c14-f01a2f6b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b63b1c14-f01a2f6b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b63b1c14-f01a2f6b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b63b1c14-f01a2f6b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2b70230-bad4ff6e.jpg,car,7,0,14,1.0,0.3333333333333333,0.5,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2b70230-bad4ff6e.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2b70230-bad4ff6e.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2b70230-bad4ff6e.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2b70230-bad4ff6e.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2b70230-bad4ff6e.jpg,traffic light,0,0,10,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bd50478a-4eb79ba3.jpg,car,3,0,3,1.0,0.5,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bd50478a-4eb79ba3.jpg,truck,1,1,0,0.5,1.0,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bd50478a-4eb79ba3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bd50478a-4eb79ba3.jpg,bicycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bd50478a-4eb79ba3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bd50478a-4eb79ba3.jpg,traffic light,2,0,2,1.0,0.5,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bc07d865-b2971089.jpg,car,1,0,17,1.0,0.05555555555555555,0.10526315789473684,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bc07d865-b2971089.jpg,truck,1,0,1,1.0,0.5,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bc07d865-b2971089.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bc07d865-b2971089.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bc07d865-b2971089.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bc07d865-b2971089.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bb2f678a-af43ed71.jpg,car,6,1,0,0.8571428571428571,1.0,0.923076923076923,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bb2f678a-af43ed71.jpg,truck,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bb2f678a-af43ed71.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bb2f678a-af43ed71.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bb2f678a-af43ed71.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bb2f678a-af43ed71.jpg,traffic light,0,0,2,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b764f1b2-7ce1c79f.jpg,car,3,0,4,1.0,0.42857142857142855,0.6,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b764f1b2-7ce1c79f.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b764f1b2-7ce1c79f.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b764f1b2-7ce1c79f.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b764f1b2-7ce1c79f.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b764f1b2-7ce1c79f.jpg,traffic light,1,0,5,1.0,0.16666666666666666,0.2857142857142857,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b5dd20c5-ed2da652.jpg,car,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b5dd20c5-ed2da652.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b5dd20c5-ed2da652.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b5dd20c5-ed2da652.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b5dd20c5-ed2da652.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b5dd20c5-ed2da652.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c7dab685-05c2f1df.jpg,car,1,1,4,0.5,0.2,0.28571428571428575,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c7dab685-05c2f1df.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c7dab685-05c2f1df.jpg,bus,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c7dab685-05c2f1df.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c7dab685-05c2f1df.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c7dab685-05c2f1df.jpg,traffic light,3,0,7,1.0,0.3,0.4615384615384615,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b5479087-2e92b8f5.jpg,car,2,0,10,1.0,0.16666666666666666,0.2857142857142857,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b5479087-2e92b8f5.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b5479087-2e92b8f5.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b5479087-2e92b8f5.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b5479087-2e92b8f5.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b5479087-2e92b8f5.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c994e726-d8b6115b.jpg,car,2,0,15,1.0,0.11764705882352941,0.21052631578947367,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c994e726-d8b6115b.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c994e726-d8b6115b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c994e726-d8b6115b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c994e726-d8b6115b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c994e726-d8b6115b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c308561a-7b825f0b.jpg,car,4,0,6,1.0,0.4,0.5714285714285715,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c308561a-7b825f0b.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c308561a-7b825f0b.jpg,bus,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c308561a-7b825f0b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c308561a-7b825f0b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c308561a-7b825f0b.jpg,traffic light,2,0,3,1.0,0.4,0.5714285714285715,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b3079ec6-df7b2d92.jpg,car,2,1,1,0.6666666666666666,0.6666666666666666,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b3079ec6-df7b2d92.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b3079ec6-df7b2d92.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b3079ec6-df7b2d92.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b3079ec6-df7b2d92.jpg,motorcycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b3079ec6-df7b2d92.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2edfbf5-e0fc7810.jpg,car,1,0,4,1.0,0.2,0.33333333333333337,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2edfbf5-e0fc7810.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2edfbf5-e0fc7810.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2edfbf5-e0fc7810.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2edfbf5-e0fc7810.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2edfbf5-e0fc7810.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b585f637-93030b36.jpg,car,9,1,10,0.9,0.47368421052631576,0.6206896551724138,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b585f637-93030b36.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b585f637-93030b36.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b585f637-93030b36.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b585f637-93030b36.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b585f637-93030b36.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bafad57f-2e29ac87.jpg,car,5,0,7,1.0,0.4166666666666667,0.5882352941176471,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bafad57f-2e29ac87.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bafad57f-2e29ac87.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bafad57f-2e29ac87.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bafad57f-2e29ac87.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bafad57f-2e29ac87.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bb9712ba-8ec90d89.jpg,car,3,0,6,1.0,0.3333333333333333,0.5,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bb9712ba-8ec90d89.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bb9712ba-8ec90d89.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bb9712ba-8ec90d89.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bb9712ba-8ec90d89.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,bb9712ba-8ec90d89.jpg,traffic light,0,0,4,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c64dd3d9-3981f6e3.jpg,car,4,1,4,0.8,0.5,0.6153846153846154,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c64dd3d9-3981f6e3.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c64dd3d9-3981f6e3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c64dd3d9-3981f6e3.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c64dd3d9-3981f6e3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c64dd3d9-3981f6e3.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,ca17cd93-f9c06b09.jpg,car,2,3,5,0.4,0.2857142857142857,0.3333333333333333,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,ca17cd93-f9c06b09.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,ca17cd93-f9c06b09.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,ca17cd93-f9c06b09.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,ca17cd93-f9c06b09.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,ca17cd93-f9c06b09.jpg,traffic light,0,0,5,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2c88d3b-1c1ad881.jpg,car,1,0,6,1.0,0.14285714285714285,0.25,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2c88d3b-1c1ad881.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2c88d3b-1c1ad881.jpg,bus,1,0,0,1.0,1.0,1.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2c88d3b-1c1ad881.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2c88d3b-1c1ad881.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,b2c88d3b-1c1ad881.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c889c950-53fabe91.jpg,car,1,0,5,1.0,0.16666666666666666,0.2857142857142857,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c889c950-53fabe91.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c889c950-53fabe91.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c889c950-53fabe91.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c889c950-53fabe91.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,low_contrast,0.1,c889c950-53fabe91.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b63b1c14-f01a2f6b.jpg,car,3,1,0,0.75,1.0,0.8571428571428571,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b63b1c14-f01a2f6b.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b63b1c14-f01a2f6b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b63b1c14-f01a2f6b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b63b1c14-f01a2f6b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b63b1c14-f01a2f6b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2b70230-bad4ff6e.jpg,car,7,0,14,1.0,0.3333333333333333,0.5,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2b70230-bad4ff6e.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2b70230-bad4ff6e.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2b70230-bad4ff6e.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2b70230-bad4ff6e.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2b70230-bad4ff6e.jpg,traffic light,0,0,10,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bd50478a-4eb79ba3.jpg,car,3,0,3,1.0,0.5,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bd50478a-4eb79ba3.jpg,truck,0,3,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bd50478a-4eb79ba3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bd50478a-4eb79ba3.jpg,bicycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bd50478a-4eb79ba3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bd50478a-4eb79ba3.jpg,traffic light,2,0,2,1.0,0.5,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bc07d865-b2971089.jpg,car,2,0,16,1.0,0.1111111111111111,0.19999999999999998,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bc07d865-b2971089.jpg,truck,1,0,1,1.0,0.5,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bc07d865-b2971089.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bc07d865-b2971089.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bc07d865-b2971089.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bc07d865-b2971089.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bb2f678a-af43ed71.jpg,car,5,1,1,0.8333333333333334,0.8333333333333334,0.8333333333333334,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bb2f678a-af43ed71.jpg,truck,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bb2f678a-af43ed71.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bb2f678a-af43ed71.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bb2f678a-af43ed71.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bb2f678a-af43ed71.jpg,traffic light,0,0,2,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b764f1b2-7ce1c79f.jpg,car,2,1,5,0.6666666666666666,0.2857142857142857,0.4,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b764f1b2-7ce1c79f.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b764f1b2-7ce1c79f.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b764f1b2-7ce1c79f.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b764f1b2-7ce1c79f.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b764f1b2-7ce1c79f.jpg,traffic light,1,0,5,1.0,0.16666666666666666,0.2857142857142857,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b5dd20c5-ed2da652.jpg,car,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b5dd20c5-ed2da652.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b5dd20c5-ed2da652.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b5dd20c5-ed2da652.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b5dd20c5-ed2da652.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b5dd20c5-ed2da652.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c7dab685-05c2f1df.jpg,car,1,1,4,0.5,0.2,0.28571428571428575,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c7dab685-05c2f1df.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c7dab685-05c2f1df.jpg,bus,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c7dab685-05c2f1df.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c7dab685-05c2f1df.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c7dab685-05c2f1df.jpg,traffic light,2,0,8,1.0,0.2,0.33333333333333337,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b5479087-2e92b8f5.jpg,car,4,2,8,0.6666666666666666,0.3333333333333333,0.4444444444444444,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b5479087-2e92b8f5.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b5479087-2e92b8f5.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b5479087-2e92b8f5.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b5479087-2e92b8f5.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b5479087-2e92b8f5.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c994e726-d8b6115b.jpg,car,4,1,13,0.8,0.23529411764705882,0.3636363636363636,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c994e726-d8b6115b.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c994e726-d8b6115b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c994e726-d8b6115b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c994e726-d8b6115b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c994e726-d8b6115b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c308561a-7b825f0b.jpg,car,4,0,6,1.0,0.4,0.5714285714285715,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c308561a-7b825f0b.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c308561a-7b825f0b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c308561a-7b825f0b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c308561a-7b825f0b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c308561a-7b825f0b.jpg,traffic light,2,0,3,1.0,0.4,0.5714285714285715,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b3079ec6-df7b2d92.jpg,car,2,1,1,0.6666666666666666,0.6666666666666666,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b3079ec6-df7b2d92.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b3079ec6-df7b2d92.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b3079ec6-df7b2d92.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b3079ec6-df7b2d92.jpg,motorcycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b3079ec6-df7b2d92.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2edfbf5-e0fc7810.jpg,car,1,1,4,0.5,0.2,0.28571428571428575,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2edfbf5-e0fc7810.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2edfbf5-e0fc7810.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2edfbf5-e0fc7810.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2edfbf5-e0fc7810.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2edfbf5-e0fc7810.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b585f637-93030b36.jpg,car,9,1,10,0.9,0.47368421052631576,0.6206896551724138,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b585f637-93030b36.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b585f637-93030b36.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b585f637-93030b36.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b585f637-93030b36.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b585f637-93030b36.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bafad57f-2e29ac87.jpg,car,4,1,8,0.8,0.3333333333333333,0.47058823529411764,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bafad57f-2e29ac87.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bafad57f-2e29ac87.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bafad57f-2e29ac87.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bafad57f-2e29ac87.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bafad57f-2e29ac87.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bb9712ba-8ec90d89.jpg,car,4,0,5,1.0,0.4444444444444444,0.6153846153846153,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bb9712ba-8ec90d89.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bb9712ba-8ec90d89.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bb9712ba-8ec90d89.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bb9712ba-8ec90d89.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,bb9712ba-8ec90d89.jpg,traffic light,0,0,4,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c64dd3d9-3981f6e3.jpg,car,4,0,4,1.0,0.5,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c64dd3d9-3981f6e3.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c64dd3d9-3981f6e3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c64dd3d9-3981f6e3.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c64dd3d9-3981f6e3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c64dd3d9-3981f6e3.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,ca17cd93-f9c06b09.jpg,car,3,3,4,0.5,0.42857142857142855,0.4615384615384615,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,ca17cd93-f9c06b09.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,ca17cd93-f9c06b09.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,ca17cd93-f9c06b09.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,ca17cd93-f9c06b09.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,ca17cd93-f9c06b09.jpg,traffic light,0,0,5,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2c88d3b-1c1ad881.jpg,car,2,0,5,1.0,0.2857142857142857,0.4444444444444445,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2c88d3b-1c1ad881.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2c88d3b-1c1ad881.jpg,bus,1,0,0,1.0,1.0,1.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2c88d3b-1c1ad881.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2c88d3b-1c1ad881.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,b2c88d3b-1c1ad881.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c889c950-53fabe91.jpg,car,1,0,5,1.0,0.16666666666666666,0.2857142857142857,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c889c950-53fabe91.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c889c950-53fabe91.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c889c950-53fabe91.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c889c950-53fabe91.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,blurred,0.1,c889c950-53fabe91.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b63b1c14-f01a2f6b.jpg,car,3,1,0,0.75,1.0,0.8571428571428571,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b63b1c14-f01a2f6b.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b63b1c14-f01a2f6b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b63b1c14-f01a2f6b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b63b1c14-f01a2f6b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b63b1c14-f01a2f6b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2b70230-bad4ff6e.jpg,car,9,1,12,0.9,0.42857142857142855,0.5806451612903225,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2b70230-bad4ff6e.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2b70230-bad4ff6e.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2b70230-bad4ff6e.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2b70230-bad4ff6e.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2b70230-bad4ff6e.jpg,traffic light,0,0,10,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bd50478a-4eb79ba3.jpg,car,3,0,3,1.0,0.5,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bd50478a-4eb79ba3.jpg,truck,1,1,0,0.5,1.0,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bd50478a-4eb79ba3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bd50478a-4eb79ba3.jpg,bicycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bd50478a-4eb79ba3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bd50478a-4eb79ba3.jpg,traffic light,2,1,2,0.6666666666666666,0.5,0.5714285714285715,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bc07d865-b2971089.jpg,car,1,0,17,1.0,0.05555555555555555,0.10526315789473684,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bc07d865-b2971089.jpg,truck,1,0,1,1.0,0.5,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bc07d865-b2971089.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bc07d865-b2971089.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bc07d865-b2971089.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bc07d865-b2971089.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bb2f678a-af43ed71.jpg,car,5,1,1,0.8333333333333334,0.8333333333333334,0.8333333333333334,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bb2f678a-af43ed71.jpg,truck,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bb2f678a-af43ed71.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bb2f678a-af43ed71.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bb2f678a-af43ed71.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bb2f678a-af43ed71.jpg,traffic light,0,0,2,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b764f1b2-7ce1c79f.jpg,car,3,0,4,1.0,0.42857142857142855,0.6,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b764f1b2-7ce1c79f.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b764f1b2-7ce1c79f.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b764f1b2-7ce1c79f.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b764f1b2-7ce1c79f.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b764f1b2-7ce1c79f.jpg,traffic light,1,0,5,1.0,0.16666666666666666,0.2857142857142857,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b5dd20c5-ed2da652.jpg,car,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b5dd20c5-ed2da652.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b5dd20c5-ed2da652.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b5dd20c5-ed2da652.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b5dd20c5-ed2da652.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b5dd20c5-ed2da652.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c7dab685-05c2f1df.jpg,car,1,1,4,0.5,0.2,0.28571428571428575,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c7dab685-05c2f1df.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c7dab685-05c2f1df.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c7dab685-05c2f1df.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c7dab685-05c2f1df.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c7dab685-05c2f1df.jpg,traffic light,3,0,7,1.0,0.3,0.4615384615384615,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b5479087-2e92b8f5.jpg,car,1,1,11,0.5,0.08333333333333333,0.14285714285714285,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b5479087-2e92b8f5.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b5479087-2e92b8f5.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b5479087-2e92b8f5.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b5479087-2e92b8f5.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b5479087-2e92b8f5.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c994e726-d8b6115b.jpg,car,2,0,15,1.0,0.11764705882352941,0.21052631578947367,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c994e726-d8b6115b.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c994e726-d8b6115b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c994e726-d8b6115b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c994e726-d8b6115b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c994e726-d8b6115b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c308561a-7b825f0b.jpg,car,4,0,6,1.0,0.4,0.5714285714285715,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c308561a-7b825f0b.jpg,truck,0,2,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c308561a-7b825f0b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c308561a-7b825f0b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c308561a-7b825f0b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c308561a-7b825f0b.jpg,traffic light,2,0,3,1.0,0.4,0.5714285714285715,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b3079ec6-df7b2d92.jpg,car,2,1,1,0.6666666666666666,0.6666666666666666,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b3079ec6-df7b2d92.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b3079ec6-df7b2d92.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b3079ec6-df7b2d92.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b3079ec6-df7b2d92.jpg,motorcycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b3079ec6-df7b2d92.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2edfbf5-e0fc7810.jpg,car,1,0,4,1.0,0.2,0.33333333333333337,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2edfbf5-e0fc7810.jpg,truck,0,2,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2edfbf5-e0fc7810.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2edfbf5-e0fc7810.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2edfbf5-e0fc7810.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2edfbf5-e0fc7810.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b585f637-93030b36.jpg,car,10,1,9,0.9090909090909091,0.5263157894736842,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b585f637-93030b36.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b585f637-93030b36.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b585f637-93030b36.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b585f637-93030b36.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b585f637-93030b36.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bafad57f-2e29ac87.jpg,car,5,0,7,1.0,0.4166666666666667,0.5882352941176471,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bafad57f-2e29ac87.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bafad57f-2e29ac87.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bafad57f-2e29ac87.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bafad57f-2e29ac87.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bafad57f-2e29ac87.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bb9712ba-8ec90d89.jpg,car,4,0,5,1.0,0.4444444444444444,0.6153846153846153,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bb9712ba-8ec90d89.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bb9712ba-8ec90d89.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bb9712ba-8ec90d89.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bb9712ba-8ec90d89.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,bb9712ba-8ec90d89.jpg,traffic light,0,0,4,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c64dd3d9-3981f6e3.jpg,car,4,0,4,1.0,0.5,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c64dd3d9-3981f6e3.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c64dd3d9-3981f6e3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c64dd3d9-3981f6e3.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c64dd3d9-3981f6e3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c64dd3d9-3981f6e3.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,ca17cd93-f9c06b09.jpg,car,4,1,3,0.8,0.5714285714285714,0.6666666666666666,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,ca17cd93-f9c06b09.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,ca17cd93-f9c06b09.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,ca17cd93-f9c06b09.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,ca17cd93-f9c06b09.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,ca17cd93-f9c06b09.jpg,traffic light,0,0,5,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2c88d3b-1c1ad881.jpg,car,1,0,6,1.0,0.14285714285714285,0.25,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2c88d3b-1c1ad881.jpg,truck,0,1,1,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2c88d3b-1c1ad881.jpg,bus,1,0,0,1.0,1.0,1.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2c88d3b-1c1ad881.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2c88d3b-1c1ad881.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,b2c88d3b-1c1ad881.jpg,traffic light,0,1,3,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c889c950-53fabe91.jpg,car,1,0,5,1.0,0.16666666666666666,0.2857142857142857,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c889c950-53fabe91.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c889c950-53fabe91.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c889c950-53fabe91.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c889c950-53fabe91.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,noisy,0.1,c889c950-53fabe91.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou01.csv
+environmental,original,0.5,b63b1c14-f01a2f6b.jpg,car,0,4,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b63b1c14-f01a2f6b.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b63b1c14-f01a2f6b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b63b1c14-f01a2f6b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b63b1c14-f01a2f6b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b63b1c14-f01a2f6b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2b70230-bad4ff6e.jpg,car,1,5,20,0.16666666666666666,0.047619047619047616,0.07407407407407407,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2b70230-bad4ff6e.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2b70230-bad4ff6e.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2b70230-bad4ff6e.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2b70230-bad4ff6e.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2b70230-bad4ff6e.jpg,traffic light,0,0,10,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bd50478a-4eb79ba3.jpg,car,0,3,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bd50478a-4eb79ba3.jpg,truck,0,3,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bd50478a-4eb79ba3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bd50478a-4eb79ba3.jpg,bicycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bd50478a-4eb79ba3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bd50478a-4eb79ba3.jpg,traffic light,0,4,4,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bc07d865-b2971089.jpg,car,0,1,18,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bc07d865-b2971089.jpg,truck,0,1,2,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bc07d865-b2971089.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bc07d865-b2971089.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bc07d865-b2971089.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bc07d865-b2971089.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bb2f678a-af43ed71.jpg,car,0,6,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bb2f678a-af43ed71.jpg,truck,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bb2f678a-af43ed71.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bb2f678a-af43ed71.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bb2f678a-af43ed71.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bb2f678a-af43ed71.jpg,traffic light,0,0,2,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b764f1b2-7ce1c79f.jpg,car,0,3,7,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b764f1b2-7ce1c79f.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b764f1b2-7ce1c79f.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b764f1b2-7ce1c79f.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b764f1b2-7ce1c79f.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b764f1b2-7ce1c79f.jpg,traffic light,0,1,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b5dd20c5-ed2da652.jpg,car,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b5dd20c5-ed2da652.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b5dd20c5-ed2da652.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b5dd20c5-ed2da652.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b5dd20c5-ed2da652.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b5dd20c5-ed2da652.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c7dab685-05c2f1df.jpg,car,0,3,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c7dab685-05c2f1df.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c7dab685-05c2f1df.jpg,bus,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c7dab685-05c2f1df.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c7dab685-05c2f1df.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c7dab685-05c2f1df.jpg,traffic light,0,3,10,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b5479087-2e92b8f5.jpg,car,0,3,12,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b5479087-2e92b8f5.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b5479087-2e92b8f5.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b5479087-2e92b8f5.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b5479087-2e92b8f5.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b5479087-2e92b8f5.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c994e726-d8b6115b.jpg,car,0,5,17,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c994e726-d8b6115b.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c994e726-d8b6115b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c994e726-d8b6115b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c994e726-d8b6115b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c994e726-d8b6115b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c308561a-7b825f0b.jpg,car,0,3,10,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c308561a-7b825f0b.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c308561a-7b825f0b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c308561a-7b825f0b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c308561a-7b825f0b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c308561a-7b825f0b.jpg,traffic light,0,2,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b3079ec6-df7b2d92.jpg,car,0,3,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b3079ec6-df7b2d92.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b3079ec6-df7b2d92.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b3079ec6-df7b2d92.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b3079ec6-df7b2d92.jpg,motorcycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b3079ec6-df7b2d92.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2edfbf5-e0fc7810.jpg,car,0,1,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2edfbf5-e0fc7810.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2edfbf5-e0fc7810.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2edfbf5-e0fc7810.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2edfbf5-e0fc7810.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2edfbf5-e0fc7810.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b585f637-93030b36.jpg,car,0,10,19,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b585f637-93030b36.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b585f637-93030b36.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b585f637-93030b36.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b585f637-93030b36.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b585f637-93030b36.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bafad57f-2e29ac87.jpg,car,0,6,12,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bafad57f-2e29ac87.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bafad57f-2e29ac87.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bafad57f-2e29ac87.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bafad57f-2e29ac87.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bafad57f-2e29ac87.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bb9712ba-8ec90d89.jpg,car,0,5,9,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bb9712ba-8ec90d89.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bb9712ba-8ec90d89.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bb9712ba-8ec90d89.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bb9712ba-8ec90d89.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,bb9712ba-8ec90d89.jpg,traffic light,0,0,4,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c64dd3d9-3981f6e3.jpg,car,0,4,8,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c64dd3d9-3981f6e3.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c64dd3d9-3981f6e3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c64dd3d9-3981f6e3.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c64dd3d9-3981f6e3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c64dd3d9-3981f6e3.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,ca17cd93-f9c06b09.jpg,car,0,6,7,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,ca17cd93-f9c06b09.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,ca17cd93-f9c06b09.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,ca17cd93-f9c06b09.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,ca17cd93-f9c06b09.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,ca17cd93-f9c06b09.jpg,traffic light,0,0,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2c88d3b-1c1ad881.jpg,car,0,1,7,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2c88d3b-1c1ad881.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2c88d3b-1c1ad881.jpg,bus,0,1,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2c88d3b-1c1ad881.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2c88d3b-1c1ad881.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,b2c88d3b-1c1ad881.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c889c950-53fabe91.jpg,car,0,1,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c889c950-53fabe91.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c889c950-53fabe91.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c889c950-53fabe91.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c889c950-53fabe91.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,original,0.5,c889c950-53fabe91.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b63b1c14-f01a2f6b.jpg,car,0,4,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b63b1c14-f01a2f6b.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b63b1c14-f01a2f6b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b63b1c14-f01a2f6b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b63b1c14-f01a2f6b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b63b1c14-f01a2f6b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2b70230-bad4ff6e.jpg,car,1,6,20,0.14285714285714285,0.047619047619047616,0.07142857142857142,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2b70230-bad4ff6e.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2b70230-bad4ff6e.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2b70230-bad4ff6e.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2b70230-bad4ff6e.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2b70230-bad4ff6e.jpg,traffic light,0,0,10,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bd50478a-4eb79ba3.jpg,car,0,3,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bd50478a-4eb79ba3.jpg,truck,0,2,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bd50478a-4eb79ba3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bd50478a-4eb79ba3.jpg,bicycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bd50478a-4eb79ba3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bd50478a-4eb79ba3.jpg,traffic light,0,2,4,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bc07d865-b2971089.jpg,car,0,1,18,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bc07d865-b2971089.jpg,truck,0,1,2,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bc07d865-b2971089.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bc07d865-b2971089.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bc07d865-b2971089.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bc07d865-b2971089.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bb2f678a-af43ed71.jpg,car,0,6,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bb2f678a-af43ed71.jpg,truck,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bb2f678a-af43ed71.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bb2f678a-af43ed71.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bb2f678a-af43ed71.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bb2f678a-af43ed71.jpg,traffic light,0,0,2,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b764f1b2-7ce1c79f.jpg,car,0,3,7,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b764f1b2-7ce1c79f.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b764f1b2-7ce1c79f.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b764f1b2-7ce1c79f.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b764f1b2-7ce1c79f.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b764f1b2-7ce1c79f.jpg,traffic light,0,1,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b5dd20c5-ed2da652.jpg,car,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b5dd20c5-ed2da652.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b5dd20c5-ed2da652.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b5dd20c5-ed2da652.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b5dd20c5-ed2da652.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b5dd20c5-ed2da652.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c7dab685-05c2f1df.jpg,car,0,2,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c7dab685-05c2f1df.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c7dab685-05c2f1df.jpg,bus,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c7dab685-05c2f1df.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c7dab685-05c2f1df.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c7dab685-05c2f1df.jpg,traffic light,0,3,10,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b5479087-2e92b8f5.jpg,car,0,2,12,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b5479087-2e92b8f5.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b5479087-2e92b8f5.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b5479087-2e92b8f5.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b5479087-2e92b8f5.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b5479087-2e92b8f5.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c994e726-d8b6115b.jpg,car,0,2,17,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c994e726-d8b6115b.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c994e726-d8b6115b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c994e726-d8b6115b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c994e726-d8b6115b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c994e726-d8b6115b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c308561a-7b825f0b.jpg,car,0,4,10,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c308561a-7b825f0b.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c308561a-7b825f0b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c308561a-7b825f0b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c308561a-7b825f0b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c308561a-7b825f0b.jpg,traffic light,0,2,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b3079ec6-df7b2d92.jpg,car,0,3,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b3079ec6-df7b2d92.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b3079ec6-df7b2d92.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b3079ec6-df7b2d92.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b3079ec6-df7b2d92.jpg,motorcycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b3079ec6-df7b2d92.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2edfbf5-e0fc7810.jpg,car,0,1,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2edfbf5-e0fc7810.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2edfbf5-e0fc7810.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2edfbf5-e0fc7810.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2edfbf5-e0fc7810.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2edfbf5-e0fc7810.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b585f637-93030b36.jpg,car,0,10,19,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b585f637-93030b36.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b585f637-93030b36.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b585f637-93030b36.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b585f637-93030b36.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b585f637-93030b36.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bafad57f-2e29ac87.jpg,car,0,5,12,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bafad57f-2e29ac87.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bafad57f-2e29ac87.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bafad57f-2e29ac87.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bafad57f-2e29ac87.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bafad57f-2e29ac87.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bb9712ba-8ec90d89.jpg,car,0,5,9,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bb9712ba-8ec90d89.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bb9712ba-8ec90d89.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bb9712ba-8ec90d89.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bb9712ba-8ec90d89.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,bb9712ba-8ec90d89.jpg,traffic light,0,0,4,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c64dd3d9-3981f6e3.jpg,car,0,5,8,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c64dd3d9-3981f6e3.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c64dd3d9-3981f6e3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c64dd3d9-3981f6e3.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c64dd3d9-3981f6e3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c64dd3d9-3981f6e3.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,ca17cd93-f9c06b09.jpg,car,0,6,7,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,ca17cd93-f9c06b09.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,ca17cd93-f9c06b09.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,ca17cd93-f9c06b09.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,ca17cd93-f9c06b09.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,ca17cd93-f9c06b09.jpg,traffic light,0,0,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2c88d3b-1c1ad881.jpg,car,0,1,7,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2c88d3b-1c1ad881.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2c88d3b-1c1ad881.jpg,bus,0,1,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2c88d3b-1c1ad881.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2c88d3b-1c1ad881.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,b2c88d3b-1c1ad881.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c889c950-53fabe91.jpg,car,0,1,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c889c950-53fabe91.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c889c950-53fabe91.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c889c950-53fabe91.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c889c950-53fabe91.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,dark,0.5,c889c950-53fabe91.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b63b1c14-f01a2f6b.jpg,car,0,4,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b63b1c14-f01a2f6b.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b63b1c14-f01a2f6b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b63b1c14-f01a2f6b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b63b1c14-f01a2f6b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b63b1c14-f01a2f6b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2b70230-bad4ff6e.jpg,car,1,6,20,0.14285714285714285,0.047619047619047616,0.07142857142857142,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2b70230-bad4ff6e.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2b70230-bad4ff6e.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2b70230-bad4ff6e.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2b70230-bad4ff6e.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2b70230-bad4ff6e.jpg,traffic light,0,0,10,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bd50478a-4eb79ba3.jpg,car,0,3,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bd50478a-4eb79ba3.jpg,truck,0,2,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bd50478a-4eb79ba3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bd50478a-4eb79ba3.jpg,bicycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bd50478a-4eb79ba3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bd50478a-4eb79ba3.jpg,traffic light,0,2,4,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bc07d865-b2971089.jpg,car,0,1,18,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bc07d865-b2971089.jpg,truck,0,1,2,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bc07d865-b2971089.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bc07d865-b2971089.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bc07d865-b2971089.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bc07d865-b2971089.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bb2f678a-af43ed71.jpg,car,0,7,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bb2f678a-af43ed71.jpg,truck,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bb2f678a-af43ed71.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bb2f678a-af43ed71.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bb2f678a-af43ed71.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bb2f678a-af43ed71.jpg,traffic light,0,0,2,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b764f1b2-7ce1c79f.jpg,car,0,3,7,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b764f1b2-7ce1c79f.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b764f1b2-7ce1c79f.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b764f1b2-7ce1c79f.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b764f1b2-7ce1c79f.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b764f1b2-7ce1c79f.jpg,traffic light,0,1,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b5dd20c5-ed2da652.jpg,car,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b5dd20c5-ed2da652.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b5dd20c5-ed2da652.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b5dd20c5-ed2da652.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b5dd20c5-ed2da652.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b5dd20c5-ed2da652.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c7dab685-05c2f1df.jpg,car,0,2,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c7dab685-05c2f1df.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c7dab685-05c2f1df.jpg,bus,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c7dab685-05c2f1df.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c7dab685-05c2f1df.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c7dab685-05c2f1df.jpg,traffic light,0,3,10,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b5479087-2e92b8f5.jpg,car,0,2,12,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b5479087-2e92b8f5.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b5479087-2e92b8f5.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b5479087-2e92b8f5.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b5479087-2e92b8f5.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b5479087-2e92b8f5.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c994e726-d8b6115b.jpg,car,0,2,17,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c994e726-d8b6115b.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c994e726-d8b6115b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c994e726-d8b6115b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c994e726-d8b6115b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c994e726-d8b6115b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c308561a-7b825f0b.jpg,car,0,4,10,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c308561a-7b825f0b.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c308561a-7b825f0b.jpg,bus,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c308561a-7b825f0b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c308561a-7b825f0b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c308561a-7b825f0b.jpg,traffic light,0,2,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b3079ec6-df7b2d92.jpg,car,0,3,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b3079ec6-df7b2d92.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b3079ec6-df7b2d92.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b3079ec6-df7b2d92.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b3079ec6-df7b2d92.jpg,motorcycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b3079ec6-df7b2d92.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2edfbf5-e0fc7810.jpg,car,0,1,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2edfbf5-e0fc7810.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2edfbf5-e0fc7810.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2edfbf5-e0fc7810.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2edfbf5-e0fc7810.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2edfbf5-e0fc7810.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b585f637-93030b36.jpg,car,0,10,19,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b585f637-93030b36.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b585f637-93030b36.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b585f637-93030b36.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b585f637-93030b36.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b585f637-93030b36.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bafad57f-2e29ac87.jpg,car,0,5,12,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bafad57f-2e29ac87.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bafad57f-2e29ac87.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bafad57f-2e29ac87.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bafad57f-2e29ac87.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bafad57f-2e29ac87.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bb9712ba-8ec90d89.jpg,car,0,3,9,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bb9712ba-8ec90d89.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bb9712ba-8ec90d89.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bb9712ba-8ec90d89.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bb9712ba-8ec90d89.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,bb9712ba-8ec90d89.jpg,traffic light,0,0,4,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c64dd3d9-3981f6e3.jpg,car,0,5,8,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c64dd3d9-3981f6e3.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c64dd3d9-3981f6e3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c64dd3d9-3981f6e3.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c64dd3d9-3981f6e3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c64dd3d9-3981f6e3.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,ca17cd93-f9c06b09.jpg,car,0,5,7,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,ca17cd93-f9c06b09.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,ca17cd93-f9c06b09.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,ca17cd93-f9c06b09.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,ca17cd93-f9c06b09.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,ca17cd93-f9c06b09.jpg,traffic light,0,0,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2c88d3b-1c1ad881.jpg,car,0,1,7,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2c88d3b-1c1ad881.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2c88d3b-1c1ad881.jpg,bus,0,1,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2c88d3b-1c1ad881.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2c88d3b-1c1ad881.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,b2c88d3b-1c1ad881.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c889c950-53fabe91.jpg,car,0,1,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c889c950-53fabe91.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c889c950-53fabe91.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c889c950-53fabe91.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c889c950-53fabe91.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,low_contrast,0.5,c889c950-53fabe91.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b63b1c14-f01a2f6b.jpg,car,0,4,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b63b1c14-f01a2f6b.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b63b1c14-f01a2f6b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b63b1c14-f01a2f6b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b63b1c14-f01a2f6b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b63b1c14-f01a2f6b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2b70230-bad4ff6e.jpg,car,1,6,20,0.14285714285714285,0.047619047619047616,0.07142857142857142,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2b70230-bad4ff6e.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2b70230-bad4ff6e.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2b70230-bad4ff6e.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2b70230-bad4ff6e.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2b70230-bad4ff6e.jpg,traffic light,0,0,10,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bd50478a-4eb79ba3.jpg,car,0,3,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bd50478a-4eb79ba3.jpg,truck,0,3,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bd50478a-4eb79ba3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bd50478a-4eb79ba3.jpg,bicycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bd50478a-4eb79ba3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bd50478a-4eb79ba3.jpg,traffic light,0,2,4,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bc07d865-b2971089.jpg,car,0,2,18,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bc07d865-b2971089.jpg,truck,0,1,2,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bc07d865-b2971089.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bc07d865-b2971089.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bc07d865-b2971089.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bc07d865-b2971089.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bb2f678a-af43ed71.jpg,car,0,6,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bb2f678a-af43ed71.jpg,truck,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bb2f678a-af43ed71.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bb2f678a-af43ed71.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bb2f678a-af43ed71.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bb2f678a-af43ed71.jpg,traffic light,0,0,2,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b764f1b2-7ce1c79f.jpg,car,0,3,7,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b764f1b2-7ce1c79f.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b764f1b2-7ce1c79f.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b764f1b2-7ce1c79f.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b764f1b2-7ce1c79f.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b764f1b2-7ce1c79f.jpg,traffic light,0,1,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b5dd20c5-ed2da652.jpg,car,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b5dd20c5-ed2da652.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b5dd20c5-ed2da652.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b5dd20c5-ed2da652.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b5dd20c5-ed2da652.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b5dd20c5-ed2da652.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c7dab685-05c2f1df.jpg,car,0,2,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c7dab685-05c2f1df.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c7dab685-05c2f1df.jpg,bus,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c7dab685-05c2f1df.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c7dab685-05c2f1df.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c7dab685-05c2f1df.jpg,traffic light,0,2,10,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b5479087-2e92b8f5.jpg,car,0,6,12,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b5479087-2e92b8f5.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b5479087-2e92b8f5.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b5479087-2e92b8f5.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b5479087-2e92b8f5.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b5479087-2e92b8f5.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c994e726-d8b6115b.jpg,car,0,5,17,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c994e726-d8b6115b.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c994e726-d8b6115b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c994e726-d8b6115b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c994e726-d8b6115b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c994e726-d8b6115b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c308561a-7b825f0b.jpg,car,0,4,10,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c308561a-7b825f0b.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c308561a-7b825f0b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c308561a-7b825f0b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c308561a-7b825f0b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c308561a-7b825f0b.jpg,traffic light,0,2,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b3079ec6-df7b2d92.jpg,car,0,3,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b3079ec6-df7b2d92.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b3079ec6-df7b2d92.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b3079ec6-df7b2d92.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b3079ec6-df7b2d92.jpg,motorcycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b3079ec6-df7b2d92.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2edfbf5-e0fc7810.jpg,car,0,2,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2edfbf5-e0fc7810.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2edfbf5-e0fc7810.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2edfbf5-e0fc7810.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2edfbf5-e0fc7810.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2edfbf5-e0fc7810.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b585f637-93030b36.jpg,car,0,10,19,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b585f637-93030b36.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b585f637-93030b36.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b585f637-93030b36.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b585f637-93030b36.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b585f637-93030b36.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bafad57f-2e29ac87.jpg,car,0,5,12,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bafad57f-2e29ac87.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bafad57f-2e29ac87.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bafad57f-2e29ac87.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bafad57f-2e29ac87.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bafad57f-2e29ac87.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bb9712ba-8ec90d89.jpg,car,0,4,9,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bb9712ba-8ec90d89.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bb9712ba-8ec90d89.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bb9712ba-8ec90d89.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bb9712ba-8ec90d89.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,bb9712ba-8ec90d89.jpg,traffic light,0,0,4,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c64dd3d9-3981f6e3.jpg,car,0,4,8,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c64dd3d9-3981f6e3.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c64dd3d9-3981f6e3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c64dd3d9-3981f6e3.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c64dd3d9-3981f6e3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c64dd3d9-3981f6e3.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,ca17cd93-f9c06b09.jpg,car,0,6,7,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,ca17cd93-f9c06b09.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,ca17cd93-f9c06b09.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,ca17cd93-f9c06b09.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,ca17cd93-f9c06b09.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,ca17cd93-f9c06b09.jpg,traffic light,0,0,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2c88d3b-1c1ad881.jpg,car,0,2,7,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2c88d3b-1c1ad881.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2c88d3b-1c1ad881.jpg,bus,0,1,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2c88d3b-1c1ad881.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2c88d3b-1c1ad881.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,b2c88d3b-1c1ad881.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c889c950-53fabe91.jpg,car,0,1,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c889c950-53fabe91.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c889c950-53fabe91.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c889c950-53fabe91.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c889c950-53fabe91.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,blurred,0.5,c889c950-53fabe91.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b63b1c14-f01a2f6b.jpg,car,0,4,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b63b1c14-f01a2f6b.jpg,truck,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b63b1c14-f01a2f6b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b63b1c14-f01a2f6b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b63b1c14-f01a2f6b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b63b1c14-f01a2f6b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2b70230-bad4ff6e.jpg,car,1,9,20,0.1,0.047619047619047616,0.06451612903225806,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2b70230-bad4ff6e.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2b70230-bad4ff6e.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2b70230-bad4ff6e.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2b70230-bad4ff6e.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2b70230-bad4ff6e.jpg,traffic light,0,0,10,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bd50478a-4eb79ba3.jpg,car,0,3,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bd50478a-4eb79ba3.jpg,truck,0,2,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bd50478a-4eb79ba3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bd50478a-4eb79ba3.jpg,bicycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bd50478a-4eb79ba3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bd50478a-4eb79ba3.jpg,traffic light,0,3,4,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bc07d865-b2971089.jpg,car,0,1,18,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bc07d865-b2971089.jpg,truck,0,1,2,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bc07d865-b2971089.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bc07d865-b2971089.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bc07d865-b2971089.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bc07d865-b2971089.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bb2f678a-af43ed71.jpg,car,0,6,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bb2f678a-af43ed71.jpg,truck,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bb2f678a-af43ed71.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bb2f678a-af43ed71.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bb2f678a-af43ed71.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bb2f678a-af43ed71.jpg,traffic light,0,0,2,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b764f1b2-7ce1c79f.jpg,car,0,3,7,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b764f1b2-7ce1c79f.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b764f1b2-7ce1c79f.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b764f1b2-7ce1c79f.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b764f1b2-7ce1c79f.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b764f1b2-7ce1c79f.jpg,traffic light,0,1,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b5dd20c5-ed2da652.jpg,car,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b5dd20c5-ed2da652.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b5dd20c5-ed2da652.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b5dd20c5-ed2da652.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b5dd20c5-ed2da652.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b5dd20c5-ed2da652.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c7dab685-05c2f1df.jpg,car,0,2,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c7dab685-05c2f1df.jpg,truck,0,1,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c7dab685-05c2f1df.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c7dab685-05c2f1df.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c7dab685-05c2f1df.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c7dab685-05c2f1df.jpg,traffic light,0,3,10,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b5479087-2e92b8f5.jpg,car,0,2,12,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b5479087-2e92b8f5.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b5479087-2e92b8f5.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b5479087-2e92b8f5.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b5479087-2e92b8f5.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b5479087-2e92b8f5.jpg,traffic light,0,0,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c994e726-d8b6115b.jpg,car,0,2,17,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c994e726-d8b6115b.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c994e726-d8b6115b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c994e726-d8b6115b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c994e726-d8b6115b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c994e726-d8b6115b.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c308561a-7b825f0b.jpg,car,0,4,10,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c308561a-7b825f0b.jpg,truck,0,2,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c308561a-7b825f0b.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c308561a-7b825f0b.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c308561a-7b825f0b.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c308561a-7b825f0b.jpg,traffic light,0,2,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b3079ec6-df7b2d92.jpg,car,0,3,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b3079ec6-df7b2d92.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b3079ec6-df7b2d92.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b3079ec6-df7b2d92.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b3079ec6-df7b2d92.jpg,motorcycle,0,0,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b3079ec6-df7b2d92.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2edfbf5-e0fc7810.jpg,car,0,1,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2edfbf5-e0fc7810.jpg,truck,0,2,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2edfbf5-e0fc7810.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2edfbf5-e0fc7810.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2edfbf5-e0fc7810.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2edfbf5-e0fc7810.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b585f637-93030b36.jpg,car,0,11,19,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b585f637-93030b36.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b585f637-93030b36.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b585f637-93030b36.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b585f637-93030b36.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b585f637-93030b36.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bafad57f-2e29ac87.jpg,car,0,5,12,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bafad57f-2e29ac87.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bafad57f-2e29ac87.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bafad57f-2e29ac87.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bafad57f-2e29ac87.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bafad57f-2e29ac87.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bb9712ba-8ec90d89.jpg,car,0,4,9,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bb9712ba-8ec90d89.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bb9712ba-8ec90d89.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bb9712ba-8ec90d89.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bb9712ba-8ec90d89.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,bb9712ba-8ec90d89.jpg,traffic light,0,0,4,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c64dd3d9-3981f6e3.jpg,car,0,4,8,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c64dd3d9-3981f6e3.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c64dd3d9-3981f6e3.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c64dd3d9-3981f6e3.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c64dd3d9-3981f6e3.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c64dd3d9-3981f6e3.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,ca17cd93-f9c06b09.jpg,car,0,5,7,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,ca17cd93-f9c06b09.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,ca17cd93-f9c06b09.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,ca17cd93-f9c06b09.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,ca17cd93-f9c06b09.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,ca17cd93-f9c06b09.jpg,traffic light,0,0,5,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2c88d3b-1c1ad881.jpg,car,0,1,7,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2c88d3b-1c1ad881.jpg,truck,0,1,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2c88d3b-1c1ad881.jpg,bus,0,1,1,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2c88d3b-1c1ad881.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2c88d3b-1c1ad881.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,b2c88d3b-1c1ad881.jpg,traffic light,0,1,3,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c889c950-53fabe91.jpg,car,0,1,6,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c889c950-53fabe91.jpg,truck,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c889c950-53fabe91.jpg,bus,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c889c950-53fabe91.jpg,bicycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c889c950-53fabe91.jpg,motorcycle,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
+environmental,noisy,0.5,c889c950-53fabe91.jpg,traffic light,0,0,0,0.0,0.0,0.0,environmental/environmental_metrics_iou05.csv
